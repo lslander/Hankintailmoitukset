@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-23T17:10:38+02:00",
+ "last_run": "2026-11-30T17:59:09+02:00",
  "periods": {
   "2026-09-22": {
    "end": "2026-09-28T23:59:59+03:00",
@@ -4573,6 +4573,355 @@
     }
    ],
    "start": "2026-11-17T00:00:00+02:00"
+  },
+  "2026-11-24": {
+   "end": "2026-11-30T23:59:59+02:00",
+   "id": "2026-11-24",
+   "label": "24.11.2026 - 30.11.2026",
+   "notices": [
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79100000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-15T12:00:00+02:00",
+     "desc": "Tällä puitejärjestelyllä hankitaan korkeatasoista, syvää ja laaja-alaista sekä teoreettista että käytännön juridista asiantuntemusta erilaisiin ja eri kokoluokan toimeksiantoihin.\n\nTilaajat - Pääkaupunkiseudun Kaupunkiliikenne Oy (Kaupunkiliikenne), Helsingin kaupungin liikenneliikelaitos (HKL), Länsimetro Oy, Ruskeasuon Varikkokiinteistö Oy, Suomenlinnan Liikenne Oy, RV Kalusto ja Varikko Oy sekä Helsingin Joukkoliikenneinfra Oy - tekevät jokainen erikseen omat hankintapäätökset. \n\nSuomenlinnan Liikenne Oy ei osallistu kilpailutukseen osa-alueella 4 eikä HKL osallistu kilpailutukseen osa-alueella 2. \n\nKaikki Tilaajat tekevät erikseen omat puitesopimukset. Mikäli sama tarjoaja valitaan Toimittajaksi usealle osa-alueelle, jokainen Tilaaja laatii lähtökohtaisesti Toimittajan kanssa yhden sopimuksen, joka kattaa kaikki kyseiset osa-alueet.\n\nSelvennyksen vuoksi todettakoon, että Kaupunkiliikenne edustaa kaikkia Tilaajia sopimuksen mukaisten palveluiden suorittamiseen liittyvissä asioissa. \n\nHankinta on jaettu eri osa-alueisiin seuraavasti:\n1. Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus\n2. Yhtiöoikeus, vero-oikeus ja työoikeus\n3. Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus\n4. Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus\n\nKaikkien osa-alueiden palvelut on määritelty tarkemmin liitteessä 2 Palvelukuvaus. \n\nJokaiselle osa-alueelle valitaan enintään kaksi (2) toimittajaa, joilta Tilaaja hankkii Palvelua tarpeen mukaan erillisten tilausten perusteella. Jokaiselle osa-alueelle muodostetaan toimittajien etusijajärjestys. Etusijajärjestys voi muuttua sopimuskauden aikana, jos toimittaja/toimittajat ilmoittavat hinnankorotuksista. Kts. Liite 1, kohta 8.2.\n\nAlle 30 000 euron (alv 0 %) arvoista palvelua tilattaessa Tilaaja toteuttaa puitejärjestelyn sisäisen toimittajavalinnan ensisijaisesti etusijamenettelyllä, jolloin Tilaaja tilaa toimeksiannon tarjouskilpailussa ensimmäiselle sijalle tulleelta toimittajalta. Tilaaja voi myös tilata toimeksiannon hankintatarpeen kannalta soveltuvimmalta toimittajalta. Näissä molemmissa tapauksissa toimittaja sitoutuu suorittamaan yksittäiset tilaukset tuntiveloituksella tarjouksessa antamillaan tuntihinnoilla Tilaajan kanssa yhdessä sovitun aikataulun mukaisesti. Tilaaja voi myös päättää minikilpailuttaa alle 30 000 euron arvoisen tilauksen. \n\nTilaaja järjestää isommista tilauksista/kokonaisuuksista (arvoltaan tasan tai yli 30 000 euroa) ensisijaisesti minikilpailutukset valittujen puitesopimustoimittajien kesken. Poikkeuksellisesti Tilaaja voi tilata toimeksiannon hankintatarpeen kannalta soveltuvimmalta toimittajalta tai tehdä toimittajavalinnan etusijamenettelyllä. \n\nPuitejärjestelyn sopimuskauden kesto on kaksi (2) vuotta. Tilaaja voi lisäksi päättää sopimuksen jatkamisesta kolmella (3) yhden vuoden optiokaudella (1+1+1).\n\nKoko hankinnan arvonlisäveroton ennakoitu arvo koko sopimuskauden aikana (ml. mahdolliset optiokaudet) on 3 020 000 euroa, josta hankinnan arvot jakautuvat osa-alueittain seuraavasti:\n1. Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus: 1 750 000 euroa\n2. Yhtiöoikeus, vero-oikeus ja työoikeus: 700 000 euroa\n3. Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus: 195 000 euroa\n4. Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus: 375 000 euroa\n\nHankintojen arvo jakautuu tilaajittain seuraavasti:\n1. Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 300 000 euroa\nHelsingin kaupungin liikenneliikelaitos: 300 000 euroa\nLänsimetro Oy: 100 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 150 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 300 000 euroa\nRV Kalusto ja Varikko Oy: 300 000 euroa\nSuomenlinnan Liikenne Oy: 300 000 euroa\n\n2. Yhtiöoikeus, vero-oikeus ja työoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 500 000 euroa\nLänsimetro Oy: 50 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 50 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 25 000 euroa\nRV Kalusto ja Varikko Oy: 25 000 euroa\nSuomenlinnan Liikenne Oy: 50 000 euroa\n\n3. Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 100 000 euroa\nHelsingin kaupungin liikenneliikelaitos: 10 000 euroa\nLänsimetro Oy: 50 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 10 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 10 000 euroa\nRV Kalusto ja Varikko Oy: 10 000 euroa\nSuomenlinnan Liikenne Oy: 5 000 euroa\n\n4. Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 100 000 euroa\nHelsingin kaupungin liikenneliikelaitos: 25 000 euroa\nLänsimetro Oy: 50 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 50 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 50 000 euroa\nRV Kalusto ja Varikko Oy: 100 000 euroa\n\nEsitetyt euromäärät ovat Tilaajien arvioita hankintojen arvosta koko sopimuskauden aikana (sisältäen mahdolliset optiokaudet). Puitejärjestely ei sisällä määrä- tai vähimmäisostovelvoitetta eikä se tuota toimittajalle yksinoikeutta Sopimuksen kohteena olevan Palvelun tuottamiseen Tilaajalle., Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus Osa-alueessa hankinnan kohteena on Tilaajan toimintaan liittyvät oikeudelliset asiantuntijapalvelut. Osa-alueen oikeudenaloihin kuuluu julkinen hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2)., Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus Osa-alueen hankinnan kohteena on teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2)., Yhtiöoikeus, vero-oikeus ja työoikeus Osa-alueen hankinnan kohteena on yhtiöoikeus, vero-oikeus ja työoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2)., Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus Osa-alueessa hankinnan kohteena on Tilaajan toimintaan liittyvät oikeudelliset asiantuntijapalvelut. Osa-alueen oikeudenaloihin kuuluu kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2).,",
+     "docs_url": "https://tarjouspalvelu.fi/hkl?id=603128&tpk=8c09ebec-e736-4b43-9bdc-e99f1bb4cb33",
+     "dps": false,
+     "framework": true,
+     "id": 62830,
+     "key": "EF-62830",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Yhtiöoikeus, vero-oikeus ja työoikeus"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-062830",
+     "org": "Pääkaupunkiseudun Kaupunkiliikenne Oy",
+     "published": "2026-11-24T05:05:05+02:00",
+     "reasons": [
+      "CPV 79100000",
+      "oikeudelli, sopimusoikeu, tietosuoja, tyooikeu"
+     ],
+     "title": "Oikeudelliset palvelut",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40683/notice/62830/overview",
+     "value": 3020000.0
+    },
+    {
+     "corrigendum": true,
+     "cpv": [
+      "79100000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-11T12:00:00+02:00",
+     "desc": "Työoikeudellisten palvelujen hankinta Keva (myöhemmin myös Tilaaja) pyytää tarjouksia työoikeudellisten palvelujen hankinnasta.\n\nHankinnan kohteena on Kevan työoikeudellisten palvelujen hankinta. \n\nTilaaja ei sitoudu mihinkään hankintamääriin.\n\nTarjouskilpailun perusteella valitaan yksi palveluntuottaja.\n\nSopimus on toistaiseksi voimassa oleva sopimus ja alkaa sopimuksen allekirjoittamisesta.,",
+     "docs_url": "https://tarjouspalvelu.fi/keva?id=614193&tpk=5b0240af-669e-4a86-93a1-e8fdc3a08dca",
+     "dps": false,
+     "framework": false,
+     "id": 63284,
+     "key": "EF-63284",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Työoikeudellisten palvelujen hankinta"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063284",
+     "org": "Keva",
+     "published": "2026-11-29T09:05:01+02:00",
+     "reasons": [
+      "CPV 79100000",
+      "oikeudelli, tyooikeu"
+     ],
+     "title": "Työoikeudellisten palvelujen hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40047/notice/63284/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79413000",
+      "79415200",
+      "79416000",
+      "79430000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-01-07T12:00:00+02:00",
+     "desc": "Strategisen viestinnän suunnittelua ja toteuttamista koskevat viestintäpalvelut Hankinnan tavoitteena on valita THL:lle strateginen viestintäkumppani tukemaan organisaation yhteiskunnallisen vaikuttavuuden vahvistamista ja viestinnän kehittämistä. Organisaation uudistumisen sekä vuonna 2024 toteutetun brändiuudistuksen myötä viestinnän rooli on laajentunut strategiseen vaikuttamiseen, minkä seurauksena toimeksiannoissa korostuvat vaikuttavuus, mitattavuus sekä kyky tavoittaa monipuolisesti erilaisia kohde- ja sidosryhmiä.\n\nValitulta toimittajalta edellytetään vahvaa strategisen viestinnän ja vaikuttamisen osaamista, näyttöjä vaikuttavien viestintäratkaisujen suunnittelusta ja toteutuksesta, kykyä tuottaa uusia näkemyksiä sekä ymmärrystä julkisen sektorin toimintaympäristöstä. Lisäksi toimittajalta edellytetään korkeatasoista projektinhallintaa, tuloksellista työskentelyä ja kustannustehokasta palvelutuotantoa.\n\nHankittavat palvelut sisältävät viestinnän ja vaikuttamisen strategista suunnittelua, konseptointia ja toteutusta, kampanjoiden ja sisältöjen luovaa suunnittelua eri kanaviin, viestinnän vaikuttavuuden mittaamista ja raportointia sekä viestinnän koulutuspalveluja. Toimittajan tulee kyetä hyödyntämään THL:n tutkimus- ja asiantuntijatietoa viestinnällisissä ratkaisuissa sekä tuomaan toimeksiantoihin itsenäisesti näkemyksellisyyttä, ennakointia ja lisäarvoa tiiviissä yhteistyössä THL:n asiantuntijoiden kanssa.\n\nHankinnan kohde on kuvattu tarkemmin tarjouspyyntöasiakirjoissa.\n\nTavoitteena on, että määräaikainen kolmen (3) vuoden mittainen sopimuskausi alkaa 1.3.2027. Hankintaan sisältyy mahdollisuus jatkaa sopimusta määräaikaisen kauden jälkeen enintään kolmella (3) vuodella.\n\nSopimukseen perustuvien hankintojen keskimääräisen yhteisarvon arvioidaan olevan vuositasolla noin 80000 euroa (ilman arvonlisäveroa) eli noin 480000 euroa koko sopimuskaudella mukaan lukien enimmäisoptiokausi eli yhteensä kuuden (6) vuoden ajalla. \n\nLisäksi hankintaan sisältyy optio hankkia palveluita enintään kolme (3) kertaa keskimääräiseen vuositasoon perustuvaa kokonaisarvoa enemmän, mikäli yhteiskunnallinen tilanne, kuten koronapandemia tai siihen rinnastettava poikkeuksellinen tilanne, niin vaatii. \n\nHankinnan ennakoitu arvo on kaikki optiot mukaan lukien 1440000 euroa.,",
+     "docs_url": "https://tarjouspalvelu.fi/thl?id=635453&tpk=0383a8b7-8007-4618-a568-0b7e9d9be190",
+     "dps": false,
+     "framework": false,
+     "id": 63126,
+     "key": "EF-63126",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79413000",
+        "79415200",
+        "79416000",
+        "79430000"
+       ],
+       "title": "Strategisen viestinnän suunnittelua ja toteuttamista koskevat viestintäpalvelut"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063126",
+     "org": "Terveyden ja hyvinvoinnin laitos",
+     "published": "2026-11-26T06:05:13+02:00",
+     "reasons": [
+      "koulutus"
+     ],
+     "title": "Strategisen viestinnän suunnittelua ja toteuttamista koskevat viestintäpalvelut",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40849/notice/63126/overview",
+     "value": 1440000.0
+    },
+    {
+     "corrigendum": true,
+     "cpv": [
+      "79410000",
+      "79419000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-14T11:00:00+02:00",
+     "desc": "Turun kaupungin konserninhallinnon hankintapalvelut kilpailuttavat kaupunkiympäristön palvelukokonaisuuden, kaupunkisuunnittelu ja maaomaisuus palvelualueen asemakaavoitusyksikön ja liikennesuunnitteluyksikön käyttöön puitejärjestelyn hankekohtaisesti sovittavista suunnittelu- ja asiantuntijapalveluista ajalle 1.4.2027 (tavoite) –31.03.2029, jonka jälkeen sopimusta voidaan tilaajan päätöksellä jatkaa 1.4.2029 – 31.03.2031 (2 vuotta). Hankinnan ennakoitu arvo on sitoumuksetta noin 3 000 000 euroa (alv 0 %). Puitejärjestelyn enimmäisarvo on 4 000 000 euroa (alv 0%). Hankintayksikkö ei sitoudu tiettyyn hankintamäärään. \n\nOsatarjoukset hyväksytään siten, että tarjous voi kohdentua yhteen tai useampaan osakokonaisuuteen. Hankinta jakautuu osakokonaisuuksiin seuraavasti. \n1)      Yhdyskuntasuunnittelu ja kaavoitus \n2)      Kaavoituksen viitesuunnitelmat ja havainnollistaminen \n3)      Rakennushistorialliset selvitykset \n4)      Meluselvitykset \n5)      Tärinäselvitykset \n6)      Ilmanlaatuselvitykset\n7)      Hulevesiselvitykset ja -suunnitelmat \n8)      Luonto- ja kasvillisuusselvitykset \n9)      Liikennesuunnittelu \n10)    Liikenneselvitykset \n11)    Vähähiilinen rakentaminen ja kiertotalous \n12)    Vuorovaikutus ja viestintä \n13)    Kaavatalous\n\nSaatujen tarjousten pohjalta tehdään puitejärjestely, johon valitaan mukaan osakokonaisuuksittain parhaat pisteet vertailussa saaneet toimittajat. Puitejärjestelyyn valitaan kullakin suunnittelutoimialalla neljästä kahdeksaan (4–8) toimittajaa, jollei kelpoisuusehdot täyttäviä tarjoajia ja hyväksyttäviä tarjouksia ole vähemmän. Alla  suunnitelma valittavien sopimustoimittajien määrästä osakokonaisuuksittain:\n\n1)      Yhdyskuntasuunnittelu ja kaavoitus - 8kpl\n2)      Kaavoituksen viitesuunnitelmat ja havainnollistaminen - 6kpl\n3)      Rakennushistorialliset selvitykset -4kpl\n4)      Meluselvitykset -4kpl\n5)      Tärinäselvitykset -4kpl\n6)      Ilmanlaatuselvitykset -4kpl\n7)      Hulevesiselvitykset ja -suunnitelmat -4kpl\n8)      Luonto- ja kasvillisuusselvitykset -6kpl\n9)      Liikennesuunnittelu -6kpl\n10)    Liikenneselvitykset -6kpl\n11)    Vähähiilinen rakentaminen ja kiertotalous -4kpl\n12)    Vuorovaikutus ja viestintä -4kpl\n13)    Kaavatalous -6kpl\n\n\nHankekohtaiset toimeksiannot minikilpailutetaan toimialakohtaisesti, kun suunnittelun tai asiantuntijapalvelun arvo on 60 000 € (alv 0 %) tai enemmän. Tällöin päätöksen perusteena on kokonaistaloudellinen edullisuus (hinta ja laatu, joka perustuu yrityksen erityisosaamiseen). Minikisojen vertailussa hinnan ja laadun välinen suhde asetetaan 40-60% välille. Halutessaan tilaajat saavat minikilpailuttaa myös alle 60 000€ tilauksia puitejärjestelyn sisällä. Puitejärjestelyn sisäinen ohjeistus on kuvattu liitteessä 2.\n\nHankkeissa, joissa on useamman toimialan suunnittelutarvetta, käytetään pääasiallisen suunnittelun toimialaa. Tilaaja pidättää itsellään oikeuden kilpailuttaa hankkeet myös julkisesti esimerkiksi suunnittelukilpailujen osalta tai toimia kaupungin oman hankintaohjeen mukaisesti pienhankinnoissa  sitoutumatta puitejärjestelyyn kaikissa hankkeissa., Yhdyskuntasuunnittelu ja kaavoitus Toimeksiannot sisältävät mm. seuraavia selvityksiä, suunnitelmia ja työkokonaisuuksia:\n- maankäyttö-, idea- ja viitesuunnitelmat\n- suunnitelmien havainnollistamiset \n- lähtötietojen keräämiset ja niiden riittävyyden arvioinnit sekä tarvittaessa niiden täydentämiset\n- kaavan osallistumis- ja arviointisuunnitelmat\n- kaavaprosessin läpivieminen ja kaava-asiakirjojen laatiminen\n- kaavojen ja maankäyttösuunnitelmien esittely- ja yleisötilaisuudet\n- kaavan laadintaan sisältyviä selvityksiä (kaupunkikuva-, maisema- ja kulttuuriympäristöselvitys sekä vihertehokkuustarkastelut)\n- suunnittelukilpailujen kilpailusihteerinä toimiminen\n- hankkeen tiedotus- ja vuorovaikutussuunnitelmat\n- projektisuunnitelmat hankkeista\n- hankeseuranta\n\nToimeksiantojen toteutuksessa tulee erityisesti huomioida Turun kaupungin ohjeistus., Kaavoituksen viitesuunnitelmat ja havainnollistaminen Toimeksiannot sisältävät mm. seuraavaa:\n- maankäyttö-, idea- ja viitesuunnitelmat\n- suunnitelmien havainnollistamiset esim. 3D-visualisointina tai Turun kaupunkimalliin tai vastaavaan upotettavina malleina\n- alueanalyysit\n- lähtötietojen keräämiset ja niiden riittävyyden arvioinnit sekä tarvittaessa niiden täydentämiset\n- suunnitelman edellyttämiä selvityksiä (esim. kaupunkikuva- ja vihertehokkuustarkastelut)\n- suunnitelmien esittely- ja yleisötilaisuudet\n\nToimeksiannot voivat koskea sekä yksittäisiä kohteita tai laajempia kaupungin osia koskevia suunnitelmia.\n\nToimeksiantojen toteutuksessa tulee erityisesti huomioida visualisoinnin antamat mahdollisuudet havainnollistaa kohde laajalle yleisölle., Rakennushistorialliset selvitykset Rakennushistoriallisella selvityksellä tarkoitetaan tässä viranomaistoiminnan tueksi laadittavaa, dokumentointiin perustuvaa raporttia tietyn alueen, kiinteistön, rakennuksen, rakennelman tai rakennusryhmän historiasta, alkuperäisasusta, käytöstä ja eri aikoina tehdyistä muutoksista. Rakennushistoriallisina selvityksinä pidetään myös rakennettuun ympäristöön keskittyviä kulttuurihistoriallisia selvityksiä tai perusinventointeja.\n\nSisältö: \nSelvitysten sisällössä on erityisesti otettava huomioon maankäytön suunnittelun ja museon tarpeet. Toimeksiantojen \ntarkoituksena on kohteen dokumentoinnin ohella selvittää kohteen kulttuurihistoriallinen, arkkitehtoninen ja ympäristöllinen \nmerkitys. \n\nTämän vuoksi kohteen arkkitehtonisen viitekehyksen, maankäytön historian ja taustalla olevan yhteiskunnallisen kehityksen tarkastelulla on toimeksiannoissa yleensä työssä suuri painoarvo. Toimeksiannossa Selvityksessä voidaan painottaa myös korjaamisen ja entisöinnin tarpeita.\n\nToimeksiannot sisältävät mm seuraavaa:\nSelvitetään riittävät tiedot rakennusten ja alueen historiasta ja muutosvaiheista, jotta kaavaa valmisteltaessa voidaan mm. \nmääritellä suojelutarve. Työn kuluessa tulee tilaajalle varata mahdollisuus kommentoida työn sisältöä sen eri vaiheissa. Raportin tulee sisältää tulosten havainnollistamisen kannalta tarpeelliset visualisoinnit (kuvat, kartat, piirustukset, kaaviot, taulukot). Raportista tulee selvästi käydä ilmi työn johtopäätökset perusteluineen.\n\nToimeksiantojen toteutuksessa tulee huomioida Museoviraston / Turun Museokeskuksen ohjeistukset., Meluselvitykset Meluselvitysten toimeksiannot sisältävät mm. seuraavaa:\n- Arvioidaan laskennallisesti maanteiden, katujen sekä rautateiden aiheuttamia melutasoja tarkasteluajankohtana, joka on \nkaavoissa yleensä 20 vuoden päästä.\n- Arvioidaan asukkaiden melulle altistumista liikennemuodoittain.\n- Selvitetään mahdollisia meluntorjuntatoimia, kuten ääneneristävyysvaatimuksia ja meluesteitä. Tutkitaan tarvittaessa useampia vaihtoehtoisia meluntorjuntaratkaisuja.\n\nMelulaskennat on tehtävä yhteispohjoismaisilla laskentamalleilla niin, että maaston muodot ja rakennukset otetaan laskennassa \nhuomioon.\n\nToimeksiantojen lähtötiedot kysytään lähtökohtaisesti Kaupunkiympäristön palvelukokonaisuuden kaavoituksesta ja liikennesuunnittelusta., Tärinäselvitykset Tärinäselvitysten toimeksiannot sisältävät mm. seuraavaa:\n- Raide ja autoliikenteen aiheuttaman tärinän mittaamista\n- Liikennetärinän mahdolliset vaikutukset rakennuksiin tai muuhun infrastruktuuriin\n- Runkomeluselvitykset, Ilmanlaatuselvitykset Ilmanlaatu-/hiukkaspäästöselvitykset sisältävät mm. seuraavaa:\n- Päästölähteiden kartoitus: Tunnistetaan alueen tulevat päästölähteet, kuten lisääntynyt tieliikenne, puunpoltto tai teollisuus. \nLaskentaan otetaan mukaan autoliikenne, energiantuotanto ja teollisuus.\n- Kartoitettavat ilman epäpuhtaudet ovat typpidioksidi NO2 sekä hengitettävät hiukkaset PM10 ja pienhiukkaset PM2,5. \n- Leviämismallilaskelmat: Lasketaan miten päästöt laimenevat ja millaisia pitoisuuksia ulkoilmassa esiintyy maanpinnalla. \n- Vertailu raja-arvoihin: Verrataan laskentatuloksia valtioneuvoston asetuksen mukaisiin ilmanlaadun raja- ja ohjearvoihin. \n- Kaavaratkaisun ohjaus: Annettujen tietojen pohjalta annetaan suosituksia kaavan sisältöön, Hulevesiselvitykset ja -suunnitelmat Toimeksiannot sisältävät mm. seuraavaa:\n- Erilaiset hulevesisuunnitelmat asemakaavojen yms. hulevesisuunnitelmista laajoihin yleiskaavallisiin ja valuma-aluetasoisiin selvityksiin \n- Vihertehokkuustarkastelut\n- Hulevesimallinnukset\n- Työmaavesien hallintasuunnitelmat\n- Tulvatarkastelut\n- Hulevesirakenteiden mitoitus ja suunnittelu tonttikohtaisista rakenteista laajoihin alueellisiin ratkaisuihin\n- Rakenteiden kustannusarviot\n- Hulevesirakenteiden hoito ja kunnossapito\n- Laadun hallintaan liittyvät suunnitelmat\n- Hule- ja pintavesien laadun sekä virtaaman mittaukset\n\nHulevesiselvitysten ja -suunnitelmien tarjoajalla tulee olla monialaista tietoa ja kokemusta. Toimeksiantojen tekeminen vaatii \nteknistä, maisemallista ja kasvillisuuteen liittyvää osaamista. Osaamista vaaditaan hulevesien viemäröinnin, erilaisten avointen \nratkaisujen sekä näiden yhdistämisen osalta., Luonto- ja kasvillisuusselvitykset Toimeksiannot sisältävät mm. seuraavaa:\n-Kaava-alueen luontoselvitykset\n\nTyö sisältää kaavatyön tausta-aineistoksi soveltuvan kaavan tavoitteet ja sisältövaatimukset täyttävän luontoselvityksen, joka \ntehdään kaavatason edellyttämällä tarkkuudella. Työssä tehdään kaava-alueen nykytilan selvitys, jossa kuvataan luonnon \nmonimuotoisuuden kannalta olennaiset alueen ominaispiirteet. \n\nKaava-alueen luontoselvityksen keskeinen sisältö:\n• kasvillisuuskartoitus, yleispiirteinen inventointi ja mahdolliset huomionarvoiset lajit\n• yleispiirteinen pesimälinnustoselvitys ja huomionarvoiset lajit\n• lintudirektiivin liitteen I lajit\n• suurten petolintujen pesäpuut (Luonnonsuojelulaki 2023/9 73§)\n• uhanlaisten eläin- ja kasvilajien elinympäristöt (Luonnonsuojelulaki 2023/9 75§)\n• erityisesti suojeltavien lajien elinympäristöt (Luonnonsuojelulaki 2023/9 77§)\n• luontodirektiivin liitteen IV (a) eläinlajien elinympäristöt (Luonnonsuojelulaki 2023/9 78§)\n• luonnonsuojelulain 64 § mukaiset suojellut luontotyypit (Luonnonsuojelulaki 2023/9 64§)\n• vesilain 2 luvun 11 § mukaiset pienvesikohteet (Vesilaki 2011/587, 2 luku, 11§)\n• vesilain 3 luvun 2 §:n kohta 8) mukaiset puron uomat (Vesilaki 2011/587, 3 luku, 2§)\n• metsälain 10 §:n mukaiset erityisen tärkeät elinympäristöt (Metsälaki 1996/1093 10§)\n• luontaiset ja rakennetun ympäristön luontotyypit (LuTu ja RYTY) ja niiden ekologisen tilan arviointi\n• valtakunnalliset METSO-kriteerit täyttävät metsäkuviot\n• muut luonnon monimuotoisuuden tai maisemallisten arvojen säilymisen kannalta arvokkaat kohteet\n• erikoiset luonnonmuodostumat ja niiden yhdistelmät\n\n-Luonto-, laji- ja lajistoselvitykset, esimerkiksi\n• luontotyyppiselvitykset\n• liito-oravaselvitykset\n• hyönteisselvitykset\n• lepakkoselvitykset (myös rakennusten)\n\n-Lupaprosesseihin liittyvät erillisselvitykset ja Natura-arviot\n\n-Vesistöt ja merialueet, esimerkiksi\n• kalat\n• pohjaeläimet\n• vesikasvillisuus\n• vedenalaiset luontotyypit\n\n-Ekologisen kompensaation selvitykset ja laskennat\n\n-Ennallistamispotentiaaliselvitykset ja ennallistamissuunnitelmat, Liikennesuunnitelmat Liikenteen suunnitteluun liittyvät toimeksiannot voivat sisältää mm. seuraavaa:\n- liikenteen esi- ja yleissuunnitelmien tekemistä tietystä alueesta tai liikenneväylästä\n- kaavaan tai muuhun alueeseen liittyvä liikenteen yleissuunnitelma, jossa määritellään liikennejärjestelyt sekä eri kulkumuotojen tarvitsemat aluevaraukset ja väylien poikkileikkaukset, Liikenneselvitykset Liikenneselvityksiin liittyvät toimeksiannot voivat sisältää mm. seuraavaa:\n- liikenteen eri osa-alueisiin liittyvien kehittämisselvitysten laatimista\n- liikenteeseen liittyvien selvitysten ja tutkimusten tekemistä, kuten kirjallisuusselvityksiä ja kyselyjä\n- liikenteellisten vaikutusarviointien laatimista kaavoista, liikennehankkeista ja kehittämisohjelmista, mm.\n-liikenne-ennusteen laatimista seudun liikennemallilla tai tarkemmalla mallintamismenetelmällä\n-liikenteen toimivuusselvityksiä eri kulkumuodoille\n-eri käyttäjäryhmiin kohdistuvien sosiaalisten tai taloudellisten vaikutusten arviointia., Vähähiilinen rakentaminen ja kiertotalous kaupunkisuunnittelussa ja -rakentamisessa Toimeksiannot sisältävät mm. seuraavia selvityksiä, suunnitelmia ja työkokonaisuuksia:\n- asema- ja yleiskaava-alueiden sekä infra- ja kaupunkirakentamishankkeiden ilmasto- ja elinkaarivaikutusten arviointi\n- rakennusten, katujen, aukioiden, puistojen, kunnallisteknisten verkostojen ja muiden infrarakenteiden hiilijalanjälkilaskelmat ja \nvaihtoehtojen vertailut\n- vähähiilisen rakentamisen ja kiertotalouden lähtökohtien, tavoitteiden ja arviointikriteerien määrittely kaavoituksen, \ninfrasuunnittelun ja kaupunkirakentamisen tueksi\n- alue-, kortteli-, tontti-, katu- ja yleisten alueiden tasoiset tarkastelut vähähiilisistä rakennus-, infra- ja alueratkaisuista\n- kaava-, yleis-, katu- ja rakennussuunnitelmien sekä toteutusratkaisujen vaihtoehtotarkastelut vähähiilisyyden, \nresurssitehokkuuden ja kiertotalouden näkökulmasta\n- rakennusten ja infrarakenteiden purkukartoitukset sekä rakennusosien, maa-ainesten ja materiaalien uudelleenkäyttöselvitykset\n- purkamisen, korjaamisen, täydennys- ja uudisrakentamisen sekä infran rakentamis- ja saneerausvaihtoehtojen vaikutusten \nvertailu elinkaarinäkökulmasta\n- kiertotaloutta tukevien toimintamallien, hankintakriteerien, suunnitteluohjeiden ja kaavamääräysten selvittäminen ja kehittäminen\n- rakentamistapaohjeisiin, kaavamääräyksiin, infra- ja kaupunkirakentamisen suunnitelmiin sekä urakka-asiakirjoihin liittyvien \nvähähiilisyyttä ja kiertotaloutta koskevien periaatteiden laatiminen\n- lähtötietojen kerääminen ja niiden riittävyyden arviointi vähähiilisen rakentamisen ja kiertotalouden näkökulmasta kaavoitus-, \ninfra- ja kaupunkirakentamishankkeissa\n- hankkeiden tavoitteita tukevien ohjeiden, suositusten, periaatekorttien, laskentamenetelmien ja seurantamallien laatiminen\n\nKuvatut toimeksiantojen sisällöt ovat ainoastaan suuntaa antavia ja jokaisessa toimeksiannossa yksilöidään erikseen tarve, \ntavoitteet, huomioitavat reunaehdot sekä muut suunnittelun ja/tai selvityksen tekemiselle olennaiset tiedot ja ohjeet., Vuorovaikutus ja viestintä kaupunkisuunnittelu- ja rakentamishankkeissa Toimeksiannot sisältävät mm. seuraavia työkokonaisuuksia:\n- selvitysten, suunnitelmien ja toteutusratkaisujen esittelyt kaavoituksen, infrasuunnittelun ja kaupunkirakentamisen eri vaiheissa\n- ilmoitusten, tiedotteiden, esitteiden ja muun viestintämateriaalin tuottaminen ja taitto\n- sosiaalisen median, verkkosivujen ja hankekohtaisten digitaalisten kanavien sisältöjen tuottaminen\n- osallistumis- ja vuorovaikutussuunnitelmien laatiminen sekä eri käyttäjä-, asukas- ja sidosryhmien osallistaminen\n- oppilaitoksille, asukkaille, päättäjille ja muille kohderyhmille suunnatun esittely- ja koulutusmateriaalin laatiminen sekä \nkoulutusten toteuttaminen\n- työpajojen, yhteiskehittämistilaisuuksien ja vuorovaikutustilaisuuksien suunnittelu, järjestäminen ja fasilitointi kaavoituksen, \ninfrasuunnittelun ja kaupunkirakentamisen sidosryhmien kanssa\n- suunnittelua, päätöksentekoa ja rakentamisen toteutusta tukevat havainnollistamiset, kuten kartat, kaaviot, taulukot, \nperiaatekuvat, vaiheistuskuvat ja visualisoinnit\n- kyselyjen suunnittelu, tuottaminen, toteuttaminen ja tulosten raportointi verkossa ja paikan päällä\n- yleisö-, asukas- ja sidosryhmätilaisuuksien suunnittelu, järjestäminen, fasilitointi ja dokumentointi\n\nToimeksiantojen toteutuksessa tulee erityisesti huomioida:\n• Turun kaupungin strategiat, ohjelmat ja ohjeistukset, erityisesti ilmasto ja kiertotaloustavoitteet\n• kaavoituksen, infrasuunnittelun ja kaupunkirakentamisen eri mittakaavat, prosessivaiheet, lupamenettelyt ja toteutuksen \nreunaehdot\n• aineistojen ja tuotosten käytettävyys osana kaava- ja suunnitelma-asiakirjoja, hankintaa, päätöksentekoa, rakentamisen toteutusta sekä ylläpitoa\n\nToimeksiannot voivat koskea yksittäisiä kaava-, katu-, puisto-, liikenne-, kunnallistekniikka- tai rakennuskohteita, laajempia alue- ja infrakokonaisuuksia, kaupunkirakentamisen ohjelmia tai koko kaupunkia koskevia periaatteellisia tarkasteluja., Kaavatalous Kaavatalouden toimeksiannot sisältävät mm. seuraavaa: \n- Asema- ja yleiskaavoihin sekä muihin maankäytön suunnittelun tarpeisiin liittyvät kaavataloudelliset tarkastelut ja \nkustannusarviot. \n- Asemakaavatasolla arvioidaan kaava-alueen toteuttamisesta aiheutuvat yleisten alueiden ja muun kaupungin vastuulle \nkuuluvan infrastruktuurin rakentamis- ja saneerauskustannukset. Tarkastelu voi sisältää muun muassa esirakentamisen, katujen, \naukioiden, puistojen, taitorakenteiden ja muiden yleisten alueiden rakentamisen ja saneeraamisen kustannuksia. Lisäksi \narvioidaan maanhankinnasta aiheutuvia kustannuksia. Tarvittaessa tunnistetaan myös muiden osapuolten vastuulle kohdistuvia kustannuksia.\n- Yleiskaavatasoisissa toimeksiannoissa tarkastelun sisältö, tavoitteet, tarkkuustaso, arvioitavat vaikutukset, lähtötiedot ja \nhuomioitavat reunaehdot määritellään toimeksiantokohtaisesti. \n- Toimeksiantoihin voi sisältyä eri kaava-, suunnittelu- tai toteutusvaihtoehtojen kaavataloudellista vertailua sekä vaihtoehtojen kustannusvaikutusten arviointia.\n- Tarvittaessa kustannukset eritellään tarkoituksenmukaisiin kokonaisuuksiin esimerkiksi alueittain, rakennuskohteittain, \ntoimenpiteittäin tai kustannusvastuun mukaan.\n- Toimeksiannon lähtötiedot, laskennan rajaus ja tarkkuustaso sovitaan toimeksiantokohtaisesti tilaajan kanssa. \n- Tarkasteluihin voi sisältyä myös kaavan toteuttamisesta aiheutuvien tulojen, kuten maanluovutustulojen, sekä muiden \nkaavatalouden kokonaisuuden kannalta olennaisten taloudellisten vaikutusten arviointia (mm. verotulot). \n\nToimeksiantojen toteutuksessa tulee erityisesti huomioida: \n- Asemakaavatasoisissa toimeksiannoissa kustannuslaskenta tulee tehdä Ihku-laskentapalvelussa. Kustannuslaskenta \nsuoritetaan lähtötietojen tarkkuustason perusteella joko hankeosalaskentana, rakennusosalaskentana tai näiden yhdistelmänä. Toimeksiannon toteutuksessa tulee huomioida Turun kaupungin Ihku-ohje.\n- Asemakaavojen infran kustannuslaskennasta toimitetaan tilaajalle Ihku-laskentapalvelusta tulostetut raportit sisältäen \npäästötiedot sekä kaavakarttapohjainen esitys laskentaan sisällytetyistä alueista. Lisäksi toimitetaan yhteenveto keskeisistä \nlaskentaoletuksista ja tunnistetuista riskeistä. Mahdolliset kaava-alueen ulkopuoliset kustannukset tulee raportoida erikseen. \nTulojen raportoinnista sovitaan toimeksiantokohtaisesti. \n- Yleiskaavatasoisissa tarkasteluissa ei lähtökohtaisesti edellytetä Ihku-laskentapalvelun käyttöä, vaan arviointimenetelmät \nvalitaan toimeksiannon tavoitteiden, tarkastelutason ja käytettävissä olevien lähtötietojen perusteella. Myös raportoinnista sovitaan erikseen toimeksiantokohtaisesti. \n\nTilaaja voi teettää kaavataloudellisen tarkastelun myös osana kaavan laadintaa tai muuta suunnittelutoimeksiantoa. \nKaavatalouden puitesopimusta käytetään erillisiin kaavataloudellisiin toimeksiantoihin tilaajan harkinnan ja tarpeen mukaan.,",
+     "docs_url": "https://tarjouspalvelu.fi/turku?id=627503&tpk=6668fe51-1976-461c-85ef-b77429c5176a",
+     "dps": false,
+     "framework": true,
+     "id": 63154,
+     "key": "EF-63154",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79410000"
+       ],
+       "title": "Vuorovaikutus ja viestintä kaupunkisuunnittelu- ja rakentamishankkeissa"
+      },
+      {
+       "cpv": [
+        "79419000"
+       ],
+       "title": "Kaavatalous"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063154",
+     "org": "Turun kaupunki",
+     "published": "2026-11-27T05:05:02+02:00",
+     "reasons": [
+      "asiantuntijapalvelu, selvitys, arviointi, koulutus"
+     ],
+     "title": "Kaavoituksen asiantuntijapalveluiden puitejärjestelysopimus ajalle (tavoite) 1.4.2027-   31.3.2029 ja optio 2 vuotta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/39587/notice/63154/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000",
+      "79413000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-18T12:00:00+02:00",
+     "desc": "Brändin mittaamiseen ja raportointiin liittyvät asiantuntijapalvelut Helsingin seudun liikenne -kuntayhtymä (jäljempänä HSL, Tilaaja, hankintayksikkö) pyytää tarjouksia HSL:n brändin mittaamiseen ja raportointiin liittyvistä asiantuntijapalveluista.\n\nHankinnan kohde ja sitä koskevat vaatimukset on kuvattu tässä tarjouspyynnössä ja sen liitteissä.,",
+     "docs_url": "https://tarjouspalvelu.fi/hsl?id=634025&tpk=67f8331c-2938-486d-aa1e-9a240976ddca",
+     "dps": false,
+     "framework": false,
+     "id": 63301,
+     "key": "EF-63301",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000",
+        "79413000"
+       ],
+       "title": "Brändin mittaamiseen ja raportointiin liittyvät asiantuntijapalvelut"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063301",
+     "org": "Helsingin seudun liikenne -kuntayhtymä",
+     "published": "2026-11-27T10:56:41+02:00",
+     "reasons": [
+      "asiantuntijapalvelu"
+     ],
+     "title": "Brändin mittaamiseen ja raportointiin liittyvät asiantuntijapalvelut",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40941/notice/63301/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79410000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-01-18T12:00:00+02:00",
+     "desc": "Xamkin AI-strategian, AI-toimeenpanosuunnitelman ja AI-hallintamallin valmistelu Kaakkois-Suomen ammattikorkeakoulu (Xamk) on tunnistanut tarpeen muodostaa yhteinen strateginen suunta tekoälyn hyödyntämiselle sekä kehittää sitä tukevaa johtamista ja hallintaa osana korkeakoulun toiminnan uudistamista. \n\nHankinnan kohteena on asiantuntijapalvelu, jonka avulla laaditaan Xamkin AI-strategia, AI-strategian toimeenpanosuunnitelma ja AI-hallintamalli. Työ toteutetaan yhteistyössä valittavan asiantuntijakumppanin kanssa siten, että Xamkin johto osallistuu strategisen tavoitetilan ja keskeisten valintojen muodostamiseen.\n\nHankinta toteutetaan jakamatta sopimusta osiin. Työssä ei lähtökohtaisesti tavoitella yksinomaan yksittäisten dokumenttien tai mallien laatimista, vaan Xamkille soveltuvan käytännön toteutukseen sopivan kokonaisuuden muodostamista. Kokonaisuuden toteutusta ei tästä syystä ole syytä jakaa osiin, vaan varmistaa kokonaisuuden yhtenäisyys toteuttamalla se yhtenä toimeksiantona.,",
+     "docs_url": "https://tarjouspalvelu.fi/xamk?id=638986&tpk=8dd51d62-2a66-4ff0-aa2d-92e05ecb3ef3",
+     "dps": false,
+     "framework": false,
+     "id": 63303,
+     "key": "EF-63303",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79410000"
+       ],
+       "title": "Xamkin AI-strategian, AI-toimeenpanosuunnitelman ja AI-hallintamallin valmistelu"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063303",
+     "org": "Kaakkois-Suomen Ammattikorkeakoulu Oy",
+     "published": "2026-11-27T11:00:07+02:00",
+     "reasons": [
+      "asiantuntijapalvelu, tekoäly"
+     ],
+     "title": "Xamkin AI-strategian, AI-toimeenpanosuunnitelman ja AI-hallintamallin valmistelu",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40942/notice/63303/overview",
+     "value": 120000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73000000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-11T14:00:00+02:00",
+     "desc": "Liikuntatutkimuksen nykytila Suomessa - arvioinnin toteutus Opetus- ja kulttuuriministeriö (jatkossa hankintayksikkö) pyytää tarjoustanne Liikuntatutkimuksen nykytila Suomessa arvioinnin toteuttamisesta tämän tarjouspyynnön ja sen liitteiden mukaisesti. \n\nHankinnan kohteena on arvioida suomalaisen liikuntatutkimuksen nykytilaa, asemaa, kohdentumista, toimijoita, edellytyksiä, vahvuuksia sekä kehittämiskohteita ja -mahdollisuuksia. Lisäksi arvioidaan suomalaisen liikuntatutkimuksen tilannetta verrokkimaihin. Arviointi tuottaa myös kehittämissuosituksia liikuntatutkimuksen kehittämiseksi Suomessa.\n\nHankinnan kohde on kuvattu tarkemmin tämän tarjouspyynnön liitteessä 1 Hankinnan kohteen kuvaus.\n\nHankintayksikkö valitsee yhden (1) toimittajan, jonka kanssa se tekee sopimuksen.\n\nSopimuskausi alkaa sopimuksen allekirjoittamisen jälkeen. Tavoitteena on allekirjoittaa sopimus arviolta 3.2.2027, ja arvioinnin tulee olla valmis 30.9.2027.\n\nHankintaa ei ole jaettu osiin, koska tutkimuksessa ei ole sellaisia selkeitä erillisiä kokonaisuuksia, joita useampi eri taho voisi toteuttaa, vaan on tärkeää, että tutkimuksen kokonaiskuvan hallinta pysyy yhdellä taholla.,",
+     "docs_url": "https://tarjouspalvelu.fi/valtioneuvostonkanslia?id=638168&tpk=ab7d6c07-b114-485b-a545-ea9e348d714c",
+     "dps": false,
+     "framework": false,
+     "id": 63312,
+     "key": "EF-63312",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "Liikuntatutkimuksen nykytila Suomessa - arvioinnin toteutus"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063312",
+     "org": "Opetus- ja kulttuuriministeriö",
+     "published": "2026-11-27T11:56:51+02:00",
+     "reasons": [
+      "arviointi"
+     ],
+     "title": "Liikuntatutkimuksen nykytila Suomessa - arvioinnin toteutus",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40945/notice/63312/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73000000",
+      "73110000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-04T12:00:00+02:00",
+     "desc": "Tutkimuspalvelun hankinta Tampereen korkeakoulusäätiö sr (Tampereen yliopisto) pyytää tarjouksia tutkimuspalvelusta hankkeelle.\n\nKyseessä on toinen tarjouspyyntö hankintatarvetta koskien.\nEnsimmäinen tarjouspyyntö julkaistiin 23.10.2025. Hankintayksikkö keskeytti hankinnan omasta aloitteestaan ennen määräaikaa/tarjouksia 5.11.2025.,",
+     "docs_url": "https://tarjouspalvelu.fi/tuni?id=630795&tpk=d766c907-aab7-450c-b2b9-d72ac84192ad",
+     "dps": false,
+     "framework": false,
+     "id": 63413,
+     "key": "EF-63413",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73000000",
+        "73110000"
+       ],
+       "title": "Tutkimuspalvelun hankinta"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063413",
+     "org": "Tampereen korkeakoulusäätiö sr",
+     "published": "2026-11-30T09:53:00+02:00",
+     "reasons": [
+      "tutkimuspalvelu"
+     ],
+     "title": "Tutkimuspalvelun hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41009/notice/63413/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79400000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-29T12:00:00+02:00",
+     "desc": "Short-Term Expert(s) – AI & Data Transformation for Smart and Sustainable Ports with the National Ports Agency (ANP), Morocco This procurement concerns the engagement of one or two experts to support the National Ports Agency (ANP) of Morocco in advancing AI and data transformation for smart and sustainable ports. The assignment combines the practical development and implementation of AI pilot solutions, data governance frameworks and operational decision-support tools with embedded capacity building and knowledge transfer, laying the foundations for scalable digital transformation across Moroccan ports.\n\nThe assignment will be implemented primarily as an on-site secondment in Morocco, with a maximum total input of 120 person-days over approximately six months, of which up to 30% may be delivered remotely. It may be delivered by one expert or two complementary experts and may additionally include up to 20 person-days of organisational backstopping support from the experts’ home organisation, within the overall ceiling of 120 person-days. The assignment is expected to commence between Mid-February and end of March 2027.\n\nThe assignment supports Morocco’s ambitions to modernise its port infrastructure and strengthen the competitiveness, efficiency and sustainability of its logistics sector. Working with ANP and relevant stakeholders, the expert(s) will co-develop and implement 2–3 high-impact AI pilot use cases in areas such as vessel arrival prediction, berth optimisation and cargo and passenger flow forecasting, alongside strengthening data governance, interoperability, operational dashboards and baseline cybersecurity practices. The assignment will also establish a practical roadmap for scaling digital solutions across selected Moroccan ports.\n\nHAUS Finnish Institute of Public Management Ltd implements this procurement on behalf of the Finnish Digital and Green Transition (FDGT) project. Through FDGT, HAUS mobilises Finnish expertise to support the digital development of public institutions in Africa, Asia, Latin America and the Caribbean through targeted expert secondments. These assignments provide a practical platform for applying Finnish know-how in international public-sector contexts while building professional networks and institutional partnerships with local stakeholders. Finnish experts may represent public sector organisations, private sector entities (from individual entrepreneurs to larger firms), or civil society organisations. \n\nThe secondment provides Finnish organisations with a relatively low-risk opportunity to gain first-hand sector experience, establish local networks and explore a strategically important and growing market. The expert(s) will work with ANP as an established public-sector host and local counterpart, while the contract is concluded with HAUS. The main assignment-related costs, including expert remuneration, flights, accommodation, daily allowances and a mission budget, are covered under the agreed contractual arrangements. Morocco is undergoing substantial investment in port modernisation, with digitalisation and green transition among its strategic priorities. Its position as a major logistics gateway between Europe and Africa, combined with opportunities linked to the EU Global Gateway strategy and international infrastructure investment programmes, makes it a particularly interesting market for Finnish expertise in AI, data analytics, smart ports, logistics, interoperability and cybersecurity. The assignment can therefore provide a practical entry point for building relationships and market understanding that may support future institutional cooperation, partnerships and business opportunities in Morocco and the wider region.\n\nHAUS handles the contracts and payments for the assignment. ANP will act as the host organisation and principal technical counterpart, providing strategic guidance, operational and technical support, facilitating access to relevant data, systems and stakeholders, and supporting the development and validation of pilot solutions.\n\nA more detailed description of the procurement is available in Annex 1 (ToR), which can be accessed by signing in to Tarjouspalvelu.,",
+     "docs_url": "https://tarjouspalvelu.fi/hausoy?id=639896&tpk=98444f2c-f9c1-489f-8869-0e3fc271409d",
+     "dps": false,
+     "framework": false,
+     "id": 63334,
+     "key": "EF-63334",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79400000"
+       ],
+       "title": "Short-Term Expert(s) – AI & Data Transformation for Smart and Sustainable Ports with the National Ports Agency (ANP), Morocco"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063334",
+     "org": "HAUS kehittämiskeskus Oy",
+     "published": "2026-11-27T13:48:05+02:00",
+     "reasons": [],
+     "title": "Short-Term Expert(s) – AI & Data Transformation for Smart and Sustainable Ports with the National Ports Agency (ANP), Morocco",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40958/notice/63334/overview",
+     "value": null
+    }
+   ],
+   "start": "2026-11-24T00:00:00+02:00"
   }
  },
  "seen": {
@@ -4690,7 +5039,16 @@
   "EF-62570": "2026-11-17",
   "EF-62635": "2026-11-17",
   "EF-62707": "2026-11-17",
-  "EF-62749": "2026-11-17"
+  "EF-62749": "2026-11-17",
+  "EF-62830": "2026-11-24",
+  "EF-63126": "2026-11-24",
+  "EF-63154": "2026-11-24",
+  "EF-63284": "2026-11-24",
+  "EF-63301": "2026-11-24",
+  "EF-63303": "2026-11-24",
+  "EF-63312": "2026-11-24",
+  "EF-63334": "2026-11-24",
+  "EF-63413": "2026-11-24"
  },
- "watermark": "2026-11-23T17:10:38+02:00"
+ "watermark": "2026-11-30T17:59:09+02:00"
 }
