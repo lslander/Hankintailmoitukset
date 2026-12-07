@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-30T17:59:09+02:00",
+ "last_run": "2026-12-07T18:00:09+02:00",
  "periods": {
   "2026-09-22": {
    "end": "2026-09-28T23:59:59+03:00",
@@ -4922,12 +4922,599 @@
     }
    ],
    "start": "2026-11-24T00:00:00+02:00"
+  },
+  "2026-12-01": {
+   "end": "2026-12-07T23:59:59+02:00",
+   "id": "2026-12-01",
+   "label": "1.12.2026 - 7.12.2026",
+   "notices": [
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-11T12:00:00+02:00",
+     "desc": "Julkisten hankintojen asiantuntija- ja kilpailutuspalveluiden puitejärjestely 2026-2030 Yleisradio Oy (jäljempänä \"Yle\") pyytää tarjouksia julkisten hankintojen asiantuntija- ja kilpailutuspalveluista. \n\nTarjouskilpailulla perustetaan puitejärjestely, johon valitaan enintään kolme (3) parhaat pisteet saanutta tarjouspyynnön mukaisen tarjouksen jättänyttä tarjoajaa. Hankinnan tavoitteena Yle voi hankkia asiantuntija- ja kilpailutuspalveluita erityisesti kiirehuippujen tasaamiseen sekä lisäksi muhin toimeksiantoihin. Kilpailutukset ovat useimmiten tavara- ja palveluhankintoja, ICT-järjestelmiä sekä rakennusurakoita.\n\nYlen tarve asiantuntija- ja konsultointipalveluille vaihtelee sopimuskauden aikana eikä ole välttämättä säännöllistä. Palvelua tilataan toimeksiantoina (puitejärjestelyn sisäinen kilpailutus) ja niiden sisältö, ajallinen kesto sekä laajuus vaihtelee. Puitejärjestelyn aikana hankittavat palvelut määritellään tarvekohtaisesti ja tarjoukset pyydetään hankintakohtaisesti liitteen 5 Puitesopimusluonnos ja liitteen 5.1 Puitejärjestleyn toimintamalli mukaisesti. \n\nPuitejärjestelyllä tehtävien hankintojen arvo on enintään 300.000,00 euroa ilman arvonlisäveroa. Sopimuskausi on määräaikainen enintään neljä (4) vuotta, ellei puitejärjestely lakkaa sitä ennemmin sen johdosta, että puitejärjestelyn enimmäisarvo (300.000,00 euroa) on saavutettu. \n\nYksityiskohtaiset tiedot puitejärjestelystä tarjouspyynnössä ja sen liitteissä.,",
+     "docs_url": "https://tarjouspalvelu.fi/yleisradiooy?id=618370&tpk=a5cc5784-b671-45a6-b6fe-b73f25a0a2d4",
+     "dps": false,
+     "framework": true,
+     "id": 200107,
+     "key": "EF-200107",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000"
+       ],
+       "title": "Julkisten hankintojen asiantuntija- ja kilpailutuspalveluiden puitejärjestely 2026-2030"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200107",
+     "org": "Yleisradio Oy",
+     "published": "2026-12-06T11:05:03+02:00",
+     "reasons": [
+      "hankintojen asiantuntija"
+     ],
+     "title": "Julkisten hankintojen asiantuntija- ja kilpailutuspalveluiden puitejärjestely 2026-2030",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41322/notice/200107/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-21T10:00:00+02:00",
+     "desc": "Perintäpalveluiden hankinta Naantalin kaupunki pyytää tarjouksia perintapäveluiden hankinnasta. Hankinnan kohde on tarkemmin kuvattu tarjouspyynnön liitteissä.,",
+     "docs_url": "https://tarjouspalvelu.fi/naantali?id=639705&tpk=33f345fa-5e69-4e12-9413-2f97bddb2c93",
+     "dps": false,
+     "framework": false,
+     "id": 200221,
+     "key": "EF-200221",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000"
+       ],
+       "title": "Perintäpalveluiden hankinta"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200221",
+     "org": "Naantalin kaupunki",
+     "published": "2026-12-07T10:17:22+02:00",
+     "reasons": [
+      "perintäpalvelu"
+     ],
+     "title": "Perintäpalveluiden hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41384/notice/200221/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "80400000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-31T12:00:00+02:00",
+     "desc": "ELTY 55 + muutosturvakoulutusten toimittajarekisteri Tämä ilmoitus on kutsu  Jyväskylän työllisyyspalvelujen perustaman dynaamisesta hankintajärjestelmästä (DPS) mukautetun toimittajarekisterin toiseen osallistumisvaiheeseen ajalla 1.12.-31-12-2026. Osallistumisilmoituksensa voivat jättää uudet soveltuvuusvaatimukset täyttävät toimijat, joilla on kiinnostusta toteuttaa muutosturvakoulutusta Jyväskylän Muuramen työllisyysalueella.\n\nJyväskylän työllisyyspalvelut julkaisivat syksyllä 2025 osallistumispyynnön ja perustivat tammikuussa 2026  pienhankintana dynaamisesta hankintajärjestelmästä (DPS) mukautetun  toimittajarekisterin, jonka kautta hankitaan 55+ muutosturvakoulutuksia Jyväskylän ja Muuramen työllisyysalueen työnhakija-asiakkaille. Koulutusten järjestämisessä hyödynnetään Cloudia tilausjärjestelmää. Hankintajärjestelmä on voimassa enintään kolme (3) vuotta sen perustamisesta alkaen ja kaikki soveltuvuusehdot täyttävät toimijat voivat osallistua siihen vuosittain erikseen ilmoitettavassa osallistumisvaiheessa. Vain toimittajarekisteriin hyväksytyt palveluntuottajat voivat tulla valituiksi tuottamaan kohderyhmän asiakkaille hankittavaa palvelua.,",
+     "docs_url": "https://tarjouspalvelu.fi/jyvaskyla?id=633509&tpk=ada8eff2-7909-43ba-a391-2ec581168f0b",
+     "dps": true,
+     "framework": false,
+     "id": 63534,
+     "key": "EF-63534",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "ELTY 55 + muutosturvakoulutusten toimittajarekisteri"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063534",
+     "org": "Jyväskylän kaupunki",
+     "published": "2026-12-01T08:59:22+02:00",
+     "reasons": [
+      "koulutus"
+     ],
+     "title": "ELTY 55 + muutosturvakoulutusten toimittajarekisteri",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41071/notice/63534/overview",
+     "value": null
+    },
+    {
+     "corrigendum": true,
+     "cpv": [
+      "79000000",
+      "79411000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-11T12:00:00+02:00",
+     "desc": "Digitoimintojen tavoitetilan ja toimeenpanon arviointi Hankinnan kohteena on Tilaajan digitaalisten toimintojen nykytilan, organisoinnin ja kyvykkyyksien arviointi sekä digitaalista transformaatiota koskevien nykyisten strategisten linjausten, vision ja tiekartan validointi.\n\nOsana hankintaa arvioidaan Tilaajan olemassa olevat digitaalista transformaatiota koskevat dokumentit, suunnitelmat ja linjaukset. Arvioinnissa tarkastellaan muun muassa digitaalisen transformaation vision ja tiekartan selkeyttä, tarkoituksenmukaisuutta, kokonaisuutta, toteutettavuutta ja aikataulun realistisuutta suhteessa Tilaajan strategisiin tavoitteisiin sekä organisaation nykyisiin kyvykkyyksiin ja resursseihin.\n\nHankinnassa ei laadita uutta digitaalisen transformaation visiota tai tiekarttaa, mutta mikäli nykyisiin Tilaajan linjauksiin tai tiekarttaan liittyy olennaisia täsmennystarpeita, Asiantuntijan tulee tuoda ne esiin ja esittää perustellut kehittämisehdotukset.\n\nHankinnan tavoitteena on muodostaa kokonaiskuva Tilaajan digitaalisten toimintojen nykytilasta ja arvioida, kuinka hyvin nykyiset toimintamallit, organisointi, roolit, vastuut, prosessit ja kyvykkyydet tukevat Tilaajan strategiaa ja digitaalisen transformaation tavoitteita. \n\nHankinnan kohdetta on kuvattu tarkemmin tarjouspyynnön liitteellä 1 (hankinnan kohteen kuvaus).\n\nHankinnan aikataulu: Tilaajan hyväksymän loppuraportin tulee olla toimitettuna Tilaajalle viimeistään 31.5.2027.  (ks. liite 1 hankinnan kohteen kuvaus, Kohta 3.3. \"Hankinnan aikataulu\").\n\nHankinnan suunniteltu sopimuskausi on 01/2027 ( xx.1.2027)-30.6.2027. \n*** HUOM! Eformsissa oli ilmoitettava päivämäärä tarkasti ja siellä on ilmoitettu 1.1.2027. Tavoite on, että Sopimus alkaa heti tammikuussa, kun hankintapäätös on annettu tiedoksi ja Sopimus allekirjoitettu.,",
+     "docs_url": "https://tarjouspalvelu.fi/businessfinland?id=630843&tpk=507ef836-5d4d-4b18-838b-21352cb5ea4b",
+     "dps": false,
+     "framework": false,
+     "id": 63571,
+     "key": "EF-63571",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000",
+        "79411000"
+       ],
+       "title": "Digitoimintojen tavoitetilan ja toimeenpanon arviointi"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063571",
+     "org": "Business Finland Oy",
+     "published": "2026-12-01T12:07:28+02:00",
+     "reasons": [
+      "arviointi"
+     ],
+     "title": "Digitoimintojen tavoitetilan ja toimeenpanon arviointi",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40517/notice/63571/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79418000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-05T12:00:00+02:00",
+     "desc": "Etelä-Savon hyvinvointialue pyytää tarjouksia ICT-kilpailutuskonsultoinnin asiantuntijapalveluista tämän tarjouspyynnön ja sen liitteiden mukaisesti. \n\nTarjoajalta vaaditaan osaamista sekä ICT-palveluista että julkisista hankinnoista., ICT-infra ja perustietotekniikka Tähän osa-alueeseen kuuluvat työasemat, M365, konesalit, verkot, pilvipalvelut, Tietoturvakilpailutukset Tähän osa-alueeseen kuuluvat tietoturvakilpailutukset kuten SOC, IAM, valvonta., Sote- ja liiketoimintajärjestelmät Tähän osa-alueeseen kuuluvat sote- ja liiketoimintajärjestelmät kuten potilastietojärjestelmät, talousjärjestelmät, HR-järjestelmät., Turvatekniikka Tähän osa-alueeseen kuuluvat ICT-kilpailutukset, joissa hankinnan pääasiallisena kohteena on turvatekniikka kuten kamerat, kulunvalvonta., Tekoäly- ja automaatioratkaisut Tekoäly- ja automaatioratkaisut,",
+     "docs_url": "https://tarjouspalvelu.fi/etelasavonhva?id=622622&tpk=1bc32ee8-68fd-45b7-892b-8cc96140dc5e",
+     "dps": false,
+     "framework": true,
+     "id": 63657,
+     "key": "EF-63657",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79418000"
+       ],
+       "title": "ICT-infra ja perustietotekniikka"
+      },
+      {
+       "cpv": [
+        "79418000"
+       ],
+       "title": "Tietoturvakilpailutukset"
+      },
+      {
+       "cpv": [
+        "79418000"
+       ],
+       "title": "Sote- ja liiketoimintajärjestelmät"
+      },
+      {
+       "cpv": [
+        "79418000"
+       ],
+       "title": "Turvatekniikka"
+      },
+      {
+       "cpv": [
+        "79418000"
+       ],
+       "title": "Tekoäly- ja automaatioratkaisut"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063657",
+     "org": "Etelä-Savon hyvinvointialue",
+     "published": "2026-12-02T09:07:07+02:00",
+     "reasons": [
+      "konsultoin, asiantuntijapalvelu, tekoäly"
+     ],
+     "title": "ICT-kilpailutuskonsultoinnin asiantuntijapalvelut",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41137/notice/63657/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "80400000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-12T23:59:00+02:00",
+     "desc": "Jatkuvan oppimisen ja työllisyyden palvelukeskus (Jotpa) hankkii koulutusta puolijohdealalle. \n\nHankinnan tavoitteena on tukea alan kasvua ja viennin kehitystä vastaamalla tiettyihin, pääsääntöisesti korkean erikoistumisasteen teknologia- ja asiantuntijaosaamiseen osaamistarpeisiin. Nyt hankittavan koulutuksen puitteissa koulutuksen tarjoajat voivat pilotoida ja kehittää uusia oppisisältöjä, jotka voivat jäädä koulutuksen tarjoajan myöhempään koulutusvalikoimaan sekä jatkuvan oppimisen tarjontaan että tutkintokoulutukseen. \n\nJotpa käynnistää puolijohdealan koulutushankinnan uudelleen. Aiempi hankintamenettely keskeytettiin, koska koulutuskokonaisuudet osoittautuivat liian laajoiksi. Kokonaisuuksia on nyt jäsennelty uudelleen siten, että koulutuksiin osallistuminen työn ohessa on aiempaa helpompaa.\n\nHankinnan kohteena oleva palvelu on kuvattu tarjouspyynnön liitteellä 1. \"Hankinnan kohteen kuvaus\"., Chip Design Fundamentals Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Design Tools Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Micro-fabrication for Industrial Production Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., System Integration Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Quantum Technology: Micro fabrication Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Quantum Technology Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Advanced Materials & Thin Films Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Manufacturing Optimization Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Leadership for Semiconductor Industry Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\"., Operational Excellence in Semiconductor Industry Tarkempi kuvaus tarjouspyynnön liitteellä. 1.\"Hankinnan kohteen kuvaus\".,",
+     "docs_url": "https://tarjouspalvelu.fi/opetushallitus?id=638171&tpk=ff7923d4-f307-41a2-bf55-79022e564689",
+     "dps": false,
+     "framework": false,
+     "id": 63798,
+     "key": "EF-63798",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Advanced Materials & Thin Films"
+      },
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Manufacturing Optimization"
+      },
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Leadership for Semiconductor Industry"
+      },
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Operational Excellence in Semiconductor Industry"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063798",
+     "org": "Jatkuvan oppimisen ja työllisyyden palvelukeskus",
+     "published": "2026-12-04T05:05:03+02:00",
+     "reasons": [
+      "koulutus"
+     ],
+     "title": "Puolijohdeteollisuuden osaamistarpeet",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41227/notice/63798/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "80430000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-01-11T16:00:00+02:00",
+     "desc": "Psykoanalyyttinen psykoterapeuttikoulutus, Oulu Hankinnan tavoitteena on tehdä sopimus psykoanalyyttiseen psykoterapeuttikoulutukseen liittyvistä koulutuspalveluista. \nKoulutus antaa valmiudet aikuisten psykoterapiaan. \n\nKoulutusohjelman pituus on 8 lukukautta (4 v.). Koulutus on tarkoitus aloittaa keväällä 2028 Oulussa edellyttäen, että riittävä osallistujamäärä sitoutuu koulutukseen.\n\nOulun yliopiston psykoterapeuttikoulutuksista vastaa lääketieteellinen tiedekunta. \n\nYleiset ohjeet psykoterapeuttikoulutusten ja -kouluttajakoulutusten järjestämiseksi Oulun yliopistossa on kuvattu liitteessä A. \nPalveluntuottajalta edellytetty palvelu on kuvattu liitteessä B.\n\nHankinnan ennakoitu arvo on 50 000 € - 64 000 € (max. budjetti).,",
+     "docs_url": "https://tarjouspalvelu.fi/oulunyliopisto?id=641027&tpk=4a8f4006-b954-496c-95df-cb82bf944973",
+     "dps": false,
+     "framework": false,
+     "id": 200150,
+     "key": "EF-200150",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "80430000"
+       ],
+       "title": "Psykoanalyyttinen psykoterapeuttikoulutus, Oulu"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200150",
+     "org": "Oulun yliopisto",
+     "published": "2026-12-04T14:19:12+02:00",
+     "reasons": [
+      "koulutus"
+     ],
+     "title": "Psykoanalyyttinen psykoterapeuttikoulutus, Oulu",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41347/notice/200150/overview",
+     "value": 64000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-08T12:00:00+02:00",
+     "desc": "Länsi-Uudenmaan hyvinvointialue (myöhemmin myös Tilaaja) pyytää tarjouksia kiinteistökonsulttipalvelujen hankinnasta.\n\nHankinta on jaettu seuraaviin osa-alueisiin:\n\nOsa-alue 1: Kiinteistöjen ja kiinteistömarkkinan kaupallinen neuvonanto\nOsa-alue 2: Kiinteistökehityskohteiden kaupallinen, toiminnallinen ja tekninen neuvonanto\nOsa-alue 3: Työympäristösuunnittelu, sisustussuunnittelu ja kalustesuunnittelu \nOsa-alue 4: Tarveselvitykset ja laatumääritykset\nOsa-alue 5: Hankintalain mukaisten vuokrahankkeiden konsultointipalvelut\nOsa-alue 6: Maaperäselvitykset ja tontinkäyttösuunnitelmat\nOsa-alue 7: Kuntoarvio ja PTS\n\nOsa-alueeseen 1 valitaan neljä (4) Toimittajaa.\nOsa-alueeseen 2 valitaan neljä (4) Toimittajaa.\nOsa-alueeseen 3 valitaan neljä (4) Toimittajaa.\nOsa-alueeseen 4 valitaan neljä (4) Toimittajaa.\nOsa-alueeseen 5 valitaan neljä (4) Toimittajaa.\nOsa-alueeseen 6 valitaan neljä (4) Toimittajaa.\nOsa-alueeseen 7 valitaan neljä (4) Toimittajaa.\n\n\nHankinnan ennakoitu arvo on 3 200 000 € (alv 0 %).\n\nHankinnan ennakoitu arvo osa-alueittain:\nOsa-alue 1: 400 000 €\nOsa-alue 2: 500 000 € \nOsa-alue 3: 400 000 €\nOsa-alue 4: 500 000 €\nOsa-alue 5: 800 000 €\nOsa-alue 6: 300 000 €\nOsa-alue 7: 300 000 €\n\nTarkempi kuvaus hankinnan sisällöstä on tarjouspyynnön liitteellä 2. \"Hankinnan kohteen kuvaus\"., Osa-alue 1: Kiinteistöjen ja kiinteistömarkkinan kaupallinen neuvonanto Osa-alue 1: Kiinteistöjen ja kiinteistömarkkinan kaupallinen neuvonanto, Osa-alue 2: Kiinteistökehityskohteiden kaupallinen, toiminnallinen ja tekninen neuvonanto Osa-alue 2: Kiinteistökehityskohteiden kaupallinen, toiminnallinen ja tekninen neuvonanto, Osa-alue 3: Työympäristösuunnittelu, sisustussuunnittelu ja kalustesuunnittelu Osa-alue 3: Työympäristösuunnittelu, sisustussuunnittelu ja kalustesuunnittelu, Osa-alue 4: Tarveselvitykset ja laatumääritykset Osa-alue 4: Tarveselvitykset ja laatumääritykset, Osa-alue 5: Hankintalain mukaisten vuokrahankkeiden konsultointipalvelut Osa-alue 5: Hankintalain mukaisten vuokrahankkeiden konsultointipalvelut, Osa-alue 6: Maaperäselvitykset ja tontinkäyttösuunnitelmat Osa-alue 6: Maaperäselvitykset ja tontinkäyttösuunnitelmat, Osa-alue 7: Kuntoarvio ja PTS Osa-alue 7: Kuntoarvio ja PTS,",
+     "docs_url": "https://tarjouspalvelu.fi/luhva?id=634470&tpk=70999d64-d68e-46f0-96e6-54b8ccda0a36",
+     "dps": false,
+     "framework": true,
+     "id": 200057,
+     "key": "EF-200057",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000"
+       ],
+       "title": "Osa-alue 5: Hankintalain mukaisten vuokrahankkeiden konsultointipalvelut"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200057",
+     "org": "Länsi-Uudenmaan hyvinvointialue",
+     "published": "2026-12-05T23:05:01+02:00",
+     "reasons": [
+      "konsultoin"
+     ],
+     "title": "Kiinteistökonsulttipalvelujen hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41287/notice/200057/overview",
+     "value": null
+    },
+    {
+     "corrigendum": true,
+     "cpv": [
+      "79417000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-18T12:00:00+02:00",
+     "desc": "Hankinnan kohteena on turvatekniikka palveluineen koko Fintrafficin konsernille, kattaen kaikki yhtiöt ja liiketoiminnot.\n\nHankinnan kohde muodostuu seuraavista osa-alueista:\n1. Järjestelmät ja laitteet palveluineen, johon sisältyy mm. kameravalvonta, kulunvalvonta, rikosilmoitin ja varaosavarastointi\n2. Lukitusratkaisut palveluineen, johon sisältyy mm. sähköinen lukitusjärjestelmä, mekaaninen lukitusjärjestelmä, hybridijärjestelmä ja varaosavarastointi \n3. Kokonaispalvelu, johon sisältyy mm. järjestelmät ja laitteet palveluineen, lukitusratkaisut palveluineen ja varaosavarastointi \n4. Turvakalusteet palveluineen, johon sisältyy mm. kassakaapit, paloturvakaapit ja varaosavarastointi \n5. Dronepalvelut, johon sisältyy mm.  liikenteenvalvonta, kehävalvonta, aluevalvonta ja varaosavarastointi\n6. Varavoimalaitteet palveluineen, johon sisältyy mm. UPS, akut, aurinkovoima, tuulivoima ja varaosavarastointi \n7. Fyysinen turvallisuus palveluineen, johon sisältyy mm.  turva-aidat, portit, puomit, esteet, ovet, pyöräsakaraportit ja varaosavarastointi\n8. Asiantuntijapalvelu, johon sisältyy mm. suunnittelu, projektinhallinta, tuki- ja ylläpito, kehitys ja laadunvarmistus    \n9. Varastointi- ja varautumispalvelut, johon sisältyy mm. varastointi, varaston hallinnointi ja muu logistiikka. \n\nHankinnan kohde ja vaatimukset ovat kuvattu tarkemmin tarjouspyynnön liitteissä., Osa-alue 1: Järjestelmät ja laitteet palveluineen Järjestelmät ja laitteet palveluineen, johon sisältyy mm. kameravalvonta, kulunvalvonta, rikosilmoitinjärjestelmät ja varaosavarastointi., Osa-alue 2: Lukitusratkaisut palveluineen Lukitusratkaisut palveluineen, johon sisältyy mm. sähköinen lukitusjärjestelmä, mekaaninen lukitusjärjestelmä, hybridijärjestelmä ja varaosavarastointi., Osa-alue 3: Kokonaispalvelu – Järjestelmät ja lukitus palveluineen Kokonaispalvelu, johon sisältyy mm. kameravalvonta, kulunvalvonta, rikosilmoitin, sähköinen lukitusjärjestelmä, mekaaninen lukitusjärjestelmä, hybridijärjestelmä ja varaosavarastointi., Osa-alue 4: Turvakalusteet palveluineen Turvakalusteet palveluineen, johon sisältyy mm. kassakaapit ja paloturvakaapit sekä varaosavarastointi., Osa-alue 5: Dronepalvelut Dronepalvelut, johon sisältyy mm. liikenteenvalvonta, kehävalvonta, aluevalvonta ja varaosavarastointi., Osa-alue 6: Varavoimalaitteet palveluineen Varavoimalaitteet palveluineen, johon sisältyy mm. UPS, akut, aurinkovoima ja tuulivoima ja varaosavarastointi., Osa-alue 7: Fyysinen turvallisuus palveluineen Fyysisen turvallisuuden ratkaisut palveluineen, johon sisältyy mm. turva-aidat, portit, puomit, esteet, turvaovet, pyöräsakaraportit ja varaosavarastointi., Osa-alue 8: Asiantuntijapalvelu Asiantuntijapalvelu, johon sisältyy mm. suunnittelu, projektinhallinta, huolto, tuki- ja ylläpito, kehitys ja laadunvarmistus., Osa-alue 9: Varastointi- ja varautumispalvelut Varautumispalvelut, jossa alustavasti mukana varastointi, varaston hallinnointi ja muu logistiikka.,",
+     "docs_url": "https://tarjouspalvelu.fi/fintraffic?id=631556&tpk=07213afb-42bd-44ae-b460-53c4a61fb375",
+     "dps": false,
+     "framework": true,
+     "id": 200183,
+     "key": "EF-200183",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79417000"
+       ],
+       "title": "Osa-alue 8: Asiantuntijapalvelu"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200183",
+     "org": "Liikenteenohjausyhtiö Fintraffic Oy",
+     "published": "2026-12-06T18:05:03+02:00",
+     "reasons": [
+      "asiantuntijapalvelu"
+     ],
+     "title": "Turvallisuustekniikka 2026–2030",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/27837/notice/200183/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79410000"
+     ],
+     "currency": "EUR",
+     "deadline": "2026-12-17T12:00:00+02:00",
+     "desc": "EU CERC Malaysia Eco-industrial Park collaboration The objective of this assignment is to support the implementation of the New Industrial Master Plan 2030 (NIMP 2030) by supporting goals and targets of “Develop new and existing clusters”. Additionally, the assignment contributes to the Circular Economy Policy Framework for the Manufacturing Sector in Malaysia, Initiative B1 Promote new / existing eco-industrial parks. This initiative will promote eco-industrial clusters to adopt greater industrial symbiosis.  Under the EU CERC Malaysia EIP collaboration project, the consultant shall undertake the following principal areas of work by:\n\n• Develop an EIP assessment framework adapted to the Malaysian context, building on SIRIM’s existing MyEIP methodology, SIRIM 54 requirements, and drawing on relevant international best practices from the European Union, and other applicable industrial symbiosis approaches.\n\n• Engage relevant Malaysian stakeholders to contextualize and validate the assessment framework and proposed criteria, identify practical barriers and institutional requirements, and strengthen stakeholder ownership of the EIP transition process.\n\n• Assess two preselected pilot sites for EIP transformation and undertake a preliminary readiness assessment of five additional industrial parks using the agreed framework and criteria and identify related investment needs and opportunities.\n\n• Facilitate peer-to-peer knowledge exchange between Malaysian and European EIP stakeholders to provide practical insights and transferable lessons from relevant practices and implementation experience.\n\n• Synthesize the assessment findings, stakeholder inputs, and peer-learning outcomes into a practical EIP operational model and a step-by-step transition guidebook for industrial park managers in Malaysia.\n\n• Establish a national EIP network and initiate ASEAN regional collaboration, building on the pilot assessments and EU-Malaysia peer exchange to sustain knowledge-sharing among Malaysian industrial parks and extend lessons learned to regional counterparts.\nThe consultants’ work will be guided and done in close collaboration with SIRIM Berhad.\n\nA more detailed description of the procurement is set out in the appendix 1,",
+     "docs_url": "https://tarjouspalvelu.fi/sitra?id=639965&tpk=82e52320-b074-48ac-a71e-a5f16e134273",
+     "dps": false,
+     "framework": false,
+     "id": 63634,
+     "key": "EF-63634",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79410000"
+       ],
+       "title": "EU CERC Malaysia Eco-industrial Park collaboration"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063634",
+     "org": "The Finnish Innovation Fund Sitra",
+     "published": "2026-12-01T16:02:01+02:00",
+     "reasons": [],
+     "title": "EU CERC Malaysia Eco-industrial Park collaboration",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41123/notice/63634/overview",
+     "value": 210000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73000000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-23T12:00:00+02:00",
+     "desc": "We want to order nanoimprint lithography (NIL) fabrication as a service to fabricate nano structures, currently fabricated by electron beam lithography followed by material deposition and lift off. The goal is to replace the electron beam lithography fabrication step, i.e. the NIL-fabricated structures we receive will be nanoimprinted holes.  The structures will be fabricated on ITO-covered substrates that we provide, we will also provide the master of the nanostructures to be replicated for the NIL process. We will also do material evaporation and the lift-off process.   The structures will contain features in the size of 70-200 nm with pitches between the features in the range of 300-500 nm.",
+     "docs_url": "https://www.hankintailmoitukset.fi/fi/public/procurement/111331/notice/160758",
+     "dps": false,
+     "framework": false,
+     "id": 160758,
+     "key": "EF-160758",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [],
+     "main_type": "ContractNotices",
+     "number": "2026-160758",
+     "org": "Aalto-korkeakoulusäätiö sr",
+     "published": "2026-12-02T09:37:51+02:00",
+     "reasons": [],
+     "title": "Nanoimprint lithography fabrication of nanostructures",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/0/notice/160758/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79400000",
+      "79416100"
+     ],
+     "currency": "EUR",
+     "deadline": "2026-12-23T16:00:00+02:00",
+     "desc": "VTK Kiinteistöt Oy:n viestintäpalveluiden hankinta VTK Kiinteistöt Oy hakee viestintäpalveluiden tarjoajaa. Kilpailutuksen kautta solmitaan yhden vuoden sopimus, jonka nojalla hankitaan viestinnän ja markkinoinnin sisällöntuotantoon liittyviä palveluja n. 4-6 työtunnin verran per viikko. Sopimukseen sisältyy optiona tilaajan oikeus jatkaa sopimuskautta 1+1 vuoden pituisilla kausilla.\n\nToimittaja tuottaa viestinnän sisältöjä mm. yhtiön www-sivuille, markkinointimateriaaleihin sekä mediatiedotteisiin. Tarjoajan on nimettävä tarjouksessaan tilaajan käyttöön viestinnän asiantuntija, joka täyttää jäljempänä asetetut soveltuvuuden vähimmäisvaatimukset.\n\nKilpailutuksen perusteella valittu toimittaja voi tehdä vastaavilla ehdoilla sopimuksen myös kaupunkikonserniin kuuluvan Vivamus Kiinteistöt Oy:n kanssa. Vivamus Kiinteistöt Oy:lle tuotettu palvelu ei sisälly tämän tarjouspyynnön mukaisiin tuntimääriin.,",
+     "docs_url": "https://tarjouspalvelu.fi/vtkoy?id=638534&tpk=aa75d153-876f-4588-a59d-ec91f24a5951",
+     "dps": false,
+     "framework": false,
+     "id": 63753,
+     "key": "EF-63753",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79400000",
+        "79416100"
+       ],
+       "title": "VTK Kiinteistöt Oy:n viestintäpalveluiden hankinta"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063753",
+     "org": "VTK Kiinteistöt Oy",
+     "published": "2026-12-02T14:55:50+02:00",
+     "reasons": [],
+     "title": "VTK Kiinteistöt Oy:n viestintäpalveluiden hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41199/notice/63753/overview",
+     "value": 150000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73200000"
+     ],
+     "currency": "EUR",
+     "deadline": "2030-12-02T12:00:00+02:00",
+     "desc": "DYNAMIC PURCHASING SYSTEM (DPS) FOR SCIENTIFIC SERVICES, INCLUDING THE SUPPORT TO THE DATA GENERATION MECHANISM Through this DPS, ECHA plans to acquire services related to the planning, consultation, and performance of scientific studies on chemical substances and groups of substances. This may in some cases require performance of studies according to OECD test guidelines, according to Good Laboratory Practice (GLP) or development and use of custom study protocols.\n\nThe requests for services under Stage 2 may include any of the tasks listed under each Area of Expertise (in section 2.3 of the DPS Specfications)\n\n1: Experimental data generation\n2: Environmental monitoring\n3: Review of existing information\n4: Method and approach development\n5: Socio-economic analysis\n6: Support to regulatory activities and processes,",
+     "docs_url": "https://tarjouspalvelu.fi/echa?id=639618&tpk=e93b898b-0945-4bf1-ad3e-c55c78431370",
+     "dps": true,
+     "framework": false,
+     "id": 63650,
+     "key": "EF-63650",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73200000"
+       ],
+       "title": "DYNAMIC PURCHASING SYSTEM (DPS) FOR SCIENTIFIC SERVICES, INCLUDING THE SUPPORT TO THE DATA GENERATION MECHANISM"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063650",
+     "org": "European Chemicals Agency (ECHA)",
+     "published": "2026-12-03T06:05:03+02:00",
+     "reasons": [],
+     "title": "DYNAMIC PURCHASING SYSTEM (DPS) FOR SCIENTIFIC SERVICES, INCLUDING THE SUPPORT TO THE DATA GENERATION MECHANISM",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41134/notice/63650/overview",
+     "value": 8000000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73112000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-18T14:00:00+02:00",
+     "desc": "Monikeilamittausten puitesopimus 2027-2030 Hankinnan kohteena on monikeilainmittausten puitesopimus Väyläviraston tarpeisiin.\n\nVäylävirasto teettää monikeilainmittauksia vesiväylien ylläpidon tarpeisiin. Monikeilainmittauksilla kerätään syvyysinformaatiota pääasiassa vesiväylien alueelta ja niiden lähiympäristöstä. Monikeilainmittausta käytetään myös rakennettujen ja muiden erikoiskohteiden tilan tutkimiseen. Monikeilainmittauksiin voidaan myös yhdistää vedenpäällisten osien laserkeilausta.\n\nPuitesopimustoimittajaksi valitaan enintään kuusi (6) tarjoajaa.\n\nHankinta on kuvattu yksityiskohtaisesti tarjouspyynnössä ja sen liitteissä.,",
+     "docs_url": "https://tarjouspalvelu.fi/vayla?id=639269&tpk=a64d2926-5a0c-4b99-a8b8-b82af8a8ef0a",
+     "dps": false,
+     "framework": true,
+     "id": 63837,
+     "key": "EF-63837",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73112000"
+       ],
+       "title": "Monikeilamittausten puitesopimus 2027-2030"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-063837",
+     "org": "Väylävirasto",
+     "published": "2026-12-04T06:05:01+02:00",
+     "reasons": [],
+     "title": "Monikeilamittausten puitesopimus 2027-2030",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41250/notice/63837/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73000000",
+      "73200000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-11T15:00:00+02:00",
+     "desc": "Nordiska miljö- och Ekonomiprogrammets anbudsinbjudan för projekt om: En bättre kunskapsbas om invånarnas prioritering av värdet på ett gott klimat och en god miljö i förhållande till andra välfärdspolitiska mål Det Nordiska Miljö- och Ekonomiprogrammet 2025–2027 under Nordiska ministerrådet välkomnar anbud för ett projekt om Kunskapsunderlag om invånarnas prioritering av av värdet på ett gott klimat och en god miljö i förhållande till andra välfärdspolitiska mål.\n\nProjektet syftar till att öka kunskapen om hur invånarna i de nordiska länderna över tid har prioriterat klimat- och miljöfrågor i förhållande till andra välfärdspolitiska mål.\n\nViktiga mål för projektet är att skapa en bättre förståelse för huruvida, och i vilken utsträckning, befolkningen i de nordiska länderna upplever konflikter och/eller synergier mellan klimat- och miljömål och andra välfärdsmål, samt hur acceptansen för miljöpolitiken påverkas av upplevda förändringar. Resultaten från projektet ska bidra till en bättre och djupare kunskapsbas för utformningen av politiken, med sikte på hur olika åtgärder som tar hänsyn till klimat- och miljöaspekter och säkerställer långsiktig hållbarhet bäst kan anpassas inom ett brett välfärdspolitiskt sammanhang som dessutom åtnjuter hög legitimitet bland befolkningen i de nordiska länderna.\n\n• Projektet ska undersöka hur invånarna i de nordiska länderna över tid har bedömt betydelsen av ett gott klimat och en god miljö jämfört med andra centrala välfärdspolitiska mål.  \n• Projektet ska dessutom sträva efter att klarlägga hur olika faktorer påverkar invånarnas värderingar avseende betydelsen av en god miljö.\n Utöver det ovan nämnda ska projektet även försöka kartlägga om det över tid finns signifikanta skillnader i samband med det ovan nämnda mellan de nordiska länderna och mellan olika socioekonomiska grupper i länderna.\n\nStor vikt läggs vid metoder som säkerställer hög validitet och reliabilitet vid genomförandet av projektet. Projekten bör ha bred nordisk täckning och uppvisa ett tydligt nordiskt mervärde.\n\nOutput och resultatförmedling\n\nProjektet leder fram till en rapport som publiceras i NMR:s publikationsserie. Konsulten inkluderar sina slutsatser och policyrekommendationer i rapporten. Därtill arrangeras ett webinar kring rapportens resultat då rapporten har publicerats. Konsulten skall bidra till att information om projektet når aktuella målgrupper i enlighet med Nordisk Ministerråds Kommunikationsstrategi 2025-2030 (länk bifogad). Konsulten ska i projektförslaget beskriva hur resultatförmedling av projektet, är tänkta att utföras. Utöver ovannämnda minimikrav, kan projektutövaren medverka till at ge rapporten synlighet genom t.ex. en debattartikel i nordiska dagstidningar, presentation på konferens eller möten. Projektutföraren bidrar också på andra sätt till att ge rapporten synlighet. \n\nRapporten publiceras i TemaNord-serien på Nordiska ministerrådets hemsida och kostnaderna för publiceringen belastar projektets totalbudget på 800 000 DKK (uppskattningsvis 25 000 DKK). Även möjliga översättningar av inledning och sammandrag hör till konsultens ansvar.\n\nI utformningen av rapporten har man hjälp av Nordiska ministerrådets TemaNord-guide til forfattare (på danska) (länk bifogad). NME beställer publicering av rapporten och de tekniska detaljerna kring rapportens utformning koms överens om tillsammans med Nordiska Ministerrådets publikations enhet.\n \nKonsulten skall vid projektets start ta fram en kort, populärt skriven text om projektet på ett skandinaviskt språk och på engelska (eventuellt även på isländska/finska) vilken används i informationsspridningen om pågående projekt. När projektet är avslutat ska konsulten utarbeta en kort artikel/sammanfattning på ett skandinaviskt språk och engelska om projektets (politiskt relevanta) resultat för kommunikation av projektets resultat och som underlag för pressmeddelande och sociala media. Projektets resultat skall presenteras på ett av programkommitténs möten eller på annat sätt presenteras för medlemmarna. Vid projektet slut ska konsulten även leverera en PowerPoint-presentation som kan användas av styrgruppen/NMR vid förmedlingen av projektets resultat efter projektavslut.,",
+     "docs_url": "https://tarjouspalvelu.fi/luva?id=632167&tpk=137de702-82d0-4e65-aadd-11197fd46d17",
+     "dps": false,
+     "framework": false,
+     "id": 200064,
+     "key": "EF-200064",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73000000",
+        "73200000"
+       ],
+       "title": "Nordiska miljö- och Ekonomiprogrammets anbudsinbjudan för projekt om: En bättre kunskapsbas om invånarnas prioritering av värdet på ett gott klimat och en god miljö i förhållande till andra välfärdspolitiska mål"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200064",
+     "org": "Lupa- ja valvontavirasto",
+     "published": "2026-12-05T13:05:01+02:00",
+     "reasons": [],
+     "title": "Nordiska miljö- och Ekonomiprogrammets anbudsinbjudan för projekt om: En bättre kunskapsbas om invånarnas prioritering av värdet på ett gott klimat och en god miljö i förhållande till andra välfärdspolitiska mål",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41290/notice/200064/overview",
+     "value": null
+    },
+    {
+     "corrigendum": true,
+     "cpv": [
+      "73111000"
+     ],
+     "currency": "",
+     "deadline": "2026-12-17T12:00:00+02:00",
+     "desc": "Whole genome sequencing (WGS) service Finnish Institute for Health and Welfare (THL) requests your Tender for whole genome sequencing of bacteria (WGS) Service. \n\nThe procurement concerns a service for whole genome sequencing of bacteria consisting of bacterial DNA extraction and whole genome sequencing (WGS) service, including shipment cost of the samples according to UN 3373. The procurement also contains a possibility to send DNA samples for WGS instead of bacterial pellets.\n  \nThe procurement is described in more detail in the Call for Tender and its annexes. The process and content of service order is described in Procurement description annex 3.\n\nThe contract period is valid for two (2) years, and thereafter until further notice. The estimated effective date of the Contract is February 2027.\n\nThe Contract will be awarded to one (1) service provider. \n\nBy submitting a tender, the tenderer accepts the terms and conditions set out in this Call for Tenders and its annexes.\n\nCall for Tenders and annexes: \n\nAnnex 1: JYSE 2025 SERVICE \nAnnex 2: Data processing annex\nAnnex 3: Procurement description \nAnnex 4: List of Bacteria \nAnnex 5: Description of Handi Service\nAnnex 6: Subcontractors \nAnnex 7: Contract draft,",
+     "docs_url": "https://tarjouspalvelu.fi/thl?id=627058&tpk=8bd8ab56-1a6f-4bb6-a72b-e35056a14812",
+     "dps": false,
+     "framework": false,
+     "id": 200086,
+     "key": "EF-200086",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73111000"
+       ],
+       "title": "Whole genome sequencing (WGS) service"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200086",
+     "org": "Finnish Institute for Health and Welfare",
+     "published": "2026-12-06T10:05:03+02:00",
+     "reasons": [],
+     "title": "Whole genome sequencing (WGS) service",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40225/notice/200086/overview",
+     "value": null
+    }
+   ],
+   "start": "2026-12-01T00:00:00+02:00"
   }
  },
  "seen": {
   "EF-160606": "2026-09-22",
   "EF-160611": "2026-09-22",
   "EF-160630": "2026-09-29",
+  "EF-160758": "2026-12-01",
+  "EF-200057": "2026-12-01",
+  "EF-200064": "2026-12-01",
+  "EF-200086": "2026-12-01",
+  "EF-200107": "2026-12-01",
+  "EF-200150": "2026-12-01",
+  "EF-200183": "2026-12-01",
+  "EF-200221": "2026-12-01",
   "EF-57633": "2026-09-22",
   "EF-57770": "2026-09-22",
   "EF-57779": "2026-09-22",
@@ -5048,7 +5635,15 @@
   "EF-63303": "2026-11-24",
   "EF-63312": "2026-11-24",
   "EF-63334": "2026-11-24",
-  "EF-63413": "2026-11-24"
+  "EF-63413": "2026-11-24",
+  "EF-63534": "2026-12-01",
+  "EF-63571": "2026-12-01",
+  "EF-63634": "2026-12-01",
+  "EF-63650": "2026-12-01",
+  "EF-63657": "2026-12-01",
+  "EF-63753": "2026-12-01",
+  "EF-63798": "2026-12-01",
+  "EF-63837": "2026-12-01"
  },
- "watermark": "2026-11-30T17:59:09+02:00"
+ "watermark": "2026-12-07T18:00:09+02:00"
 }
