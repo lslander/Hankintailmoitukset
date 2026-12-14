@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-07T18:00:09+02:00",
+ "last_run": "2026-12-14T11:48:33+02:00",
  "periods": {
   "2026-09-22": {
    "end": "2026-09-28T23:59:59+03:00",
@@ -5501,6 +5501,558 @@
     }
    ],
    "start": "2026-12-01T00:00:00+02:00"
+  },
+  "2026-12-08": {
+   "end": "2026-12-14T23:59:59+02:00",
+   "id": "2026-12-08",
+   "label": "8.12.2026 - 14.12.2026",
+   "notices": [
+    {
+     "corrigendum": true,
+     "cpv": [
+      "79000000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-01-31T23:59:00+02:00",
+     "desc": "Kyberturvan ja tietosuojan asiantuntijapalvelut 2025 (00751) DYNAAMISEN HANKINTAJÄRJESTELMÄN KOHDE\n\nTämän dynaamisen hankintajärjestelmän (DPS) kohteena ovat kyberturvallisuuteen, tietosuojaan ja tiedonhallintaan liittyvät asiantuntijapalvelut Hansel Oy:n asiakkaille. Asiantuntijapalvelujen lisäksi asiakkaat voivat hankkia rajoitetusti myös hankinnan kohteen mukaisten toimeksiantojen toteutuksessa hyödynnettäviä laitteita, valmisohjelmistoja ja/tai käyttöympäristöjä. DPS:n kohde on kuvattu tarkemmin osallistumispyynnössä ja sen liitteissä, erityisesti liitteessä \"Dynaamisen hankintajärjestelmän kohde\". \n\nDPS:n keston aikana kaikki kiinnostuneet ehdokkaat voivat tehdä siihen osallistumishakemuksen. \n\nDPS on voimassa hankintailmoituksessa ilmoitettuun päivään asti, ellei sitä keskeytetä tai muuteta DPS:n voimassaollessa. \n\nHansel Oy:n asiakkaat toteuttavat hankinnat DPS:ään hyväksyttyjen ehdokkaiden kesken DPS:n sisäisillä kilpailutuksilla, jotka voivat ajoittua DPS:n koko hankintavaiheen ajalle. DPS:n hankintavaihe alkaa perustamisvaiheen jälkeen 1.10.2025 ja päättyy DPS:n voimassaoloajan päättyessä. \n\nAsiakkaiden hankintasopimukset voivat olla voimassa enintään kuusi (6) vuotta.\n\nDYNAAMISEN HANKINTAJÄRJESTELMÄN LAAJUUS \n\nDynaamisen hankintajärjestelmän ennakoitu kokonaisarvo on enintään 150 000 000 euroa (ilman arvonlisäveroa).,",
+     "docs_url": "https://tarjouspalvelu.fi/hansel?id=570948&tpk=e0f51e0b-e568-4086-87f8-7378c985ed87",
+     "dps": true,
+     "framework": false,
+     "id": 200291,
+     "key": "EF-200291",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000"
+       ],
+       "title": "Kyberturvan ja tietosuojan asiantuntijapalvelut 2025 (00751)"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200291",
+     "org": "Hansel Oy",
+     "published": "2026-12-08T06:05:08+02:00",
+     "reasons": [
+      "tietosuoja"
+     ],
+     "title": "Kyberturvan ja tietosuojan asiantuntijapalvelut 2025 (00751)",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/19194/notice/200291/overview",
+     "value": 150000000.0
+    },
+    {
+     "corrigendum": true,
+     "cpv": [
+      "79100000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-22T12:00:00+02:00",
+     "desc": "Tällä puitejärjestelyllä hankitaan korkeatasoista, syvää ja laaja-alaista sekä teoreettista että käytännön juridista asiantuntemusta erilaisiin ja eri kokoluokan toimeksiantoihin.\n\nTilaajat - Pääkaupunkiseudun Kaupunkiliikenne Oy (Kaupunkiliikenne), Helsingin kaupungin liikenneliikelaitos (HKL), Länsimetro Oy, Ruskeasuon Varikkokiinteistö Oy, Suomenlinnan Liikenne Oy, RV Kalusto ja Varikko Oy sekä Helsingin Joukkoliikenneinfra Oy - tekevät jokainen erikseen omat hankintapäätökset. \n\nSuomenlinnan Liikenne Oy ei osallistu kilpailutukseen osa-alueella 4 eikä HKL osallistu kilpailutukseen osa-alueella 2. \n\nKaikki Tilaajat tekevät erikseen omat puitesopimukset. Mikäli sama tarjoaja valitaan Toimittajaksi usealle osa-alueelle, jokainen Tilaaja laatii lähtökohtaisesti Toimittajan kanssa yhden sopimuksen, joka kattaa kaikki kyseiset osa-alueet.\n\nSelvennyksen vuoksi todettakoon, että Kaupunkiliikenne edustaa kaikkia Tilaajia sopimuksen mukaisten palveluiden suorittamiseen liittyvissä asioissa. \n\nHankinta on jaettu eri osa-alueisiin seuraavasti:\n1. Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus\n2. Yhtiöoikeus, vero-oikeus ja työoikeus\n3. Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus\n4. Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus\n\nKaikkien osa-alueiden palvelut on määritelty tarkemmin liitteessä 2 Palvelukuvaus. \n\nJokaiselle osa-alueelle valitaan enintään kaksi (2) toimittajaa, joilta Tilaaja hankkii Palvelua tarpeen mukaan erillisten tilausten perusteella. Jokaiselle osa-alueelle muodostetaan toimittajien etusijajärjestys. Etusijajärjestys voi muuttua sopimuskauden aikana, jos toimittaja/toimittajat ilmoittavat hinnankorotuksista. Kts. Liite 1, kohta 8.2.\n\nAlle 30 000 euron (alv 0 %) arvoista palvelua tilattaessa Tilaaja toteuttaa puitejärjestelyn sisäisen toimittajavalinnan ensisijaisesti etusijamenettelyllä, jolloin Tilaaja tilaa toimeksiannon tarjouskilpailussa ensimmäiselle sijalle tulleelta toimittajalta. Tilaaja voi myös tilata toimeksiannon hankintatarpeen kannalta soveltuvimmalta toimittajalta. Näissä molemmissa tapauksissa toimittaja sitoutuu suorittamaan yksittäiset tilaukset tuntiveloituksella tarjouksessa antamillaan tuntihinnoilla Tilaajan kanssa yhdessä sovitun aikataulun mukaisesti. Tilaaja voi myös päättää minikilpailuttaa alle 30 000 euron arvoisen tilauksen. \n\nTilaaja järjestää isommista tilauksista/kokonaisuuksista (arvoltaan tasan tai yli 30 000 euroa) ensisijaisesti minikilpailutukset valittujen puitesopimustoimittajien kesken. Poikkeuksellisesti Tilaaja voi tilata toimeksiannon hankintatarpeen kannalta soveltuvimmalta toimittajalta tai tehdä toimittajavalinnan etusijamenettelyllä. \n\nPuitejärjestelyn sopimuskauden kesto on kaksi (2) vuotta. Tilaaja voi lisäksi päättää sopimuksen jatkamisesta kolmella (3) yhden vuoden optiokaudella (1+1+1).\n\nKoko hankinnan arvonlisäveroton ennakoitu arvo koko sopimuskauden aikana (ml. mahdolliset optiokaudet) on 3 020 000 euroa, josta hankinnan arvot jakautuvat osa-alueittain seuraavasti:\n1. Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus: 1 750 000 euroa\n2. Yhtiöoikeus, vero-oikeus ja työoikeus: 700 000 euroa\n3. Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus: 195 000 euroa\n4. Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus: 375 000 euroa\n\nHankintojen arvo jakautuu tilaajittain seuraavasti:\n1. Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 300 000 euroa\nHelsingin kaupungin liikenneliikelaitos: 300 000 euroa\nLänsimetro Oy: 100 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 150 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 300 000 euroa\nRV Kalusto ja Varikko Oy: 300 000 euroa\nSuomenlinnan Liikenne Oy: 300 000 euroa\n\n2. Yhtiöoikeus, vero-oikeus ja työoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 500 000 euroa\nLänsimetro Oy: 50 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 50 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 25 000 euroa\nRV Kalusto ja Varikko Oy: 25 000 euroa\nSuomenlinnan Liikenne Oy: 50 000 euroa\n\n3. Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 100 000 euroa\nHelsingin kaupungin liikenneliikelaitos: 10 000 euroa\nLänsimetro Oy: 50 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 10 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 10 000 euroa\nRV Kalusto ja Varikko Oy: 10 000 euroa\nSuomenlinnan Liikenne Oy: 5 000 euroa\n\n4. Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus:\nPääkaupunkiseudun Kaupunkiliikenne Oy: 100 000 euroa\nHelsingin kaupungin liikenneliikelaitos: 25 000 euroa\nLänsimetro Oy: 50 000 euroa\nRuskeasuon Varikkokiinteistö Oy: 50 000 euroa\nHelsingin Joukkoliikenneinfra Oy: 50 000 euroa\nRV Kalusto ja Varikko Oy: 100 000 euroa\n\nEsitetyt euromäärät ovat Tilaajien arvioita hankintojen arvosta koko sopimuskauden aikana (sisältäen mahdolliset optiokaudet). Puitejärjestely ei sisällä määrä- tai vähimmäisostovelvoitetta eikä se tuota toimittajalle yksinoikeutta Sopimuksen kohteena olevan Palvelun tuottamiseen Tilaajalle., Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus Osa-alueessa hankinnan kohteena on Tilaajan toimintaan liittyvät oikeudelliset asiantuntijapalvelut. Osa-alueen oikeudenaloihin kuuluu julkinen hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2)., Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus Osa-alueen hankinnan kohteena on teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2)., Yhtiöoikeus, vero-oikeus ja työoikeus Osa-alueen hankinnan kohteena on yhtiöoikeus, vero-oikeus ja työoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2)., Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus Osa-alueessa hankinnan kohteena on Tilaajan toimintaan liittyvät oikeudelliset asiantuntijapalvelut. Osa-alueen oikeudenaloihin kuuluu kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus. Osa-alueen tarkempi erittely on kuvattu Palvelukuvauksessa (Liite 2).,",
+     "docs_url": "https://tarjouspalvelu.fi/hkl?id=603128&tpk=8c09ebec-e736-4b43-9bdc-e99f1bb4cb33",
+     "dps": false,
+     "framework": true,
+     "id": 200460,
+     "key": "EF-200460",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Hankintaoikeus, sopimusoikeus ja vahingonkorvausoikeus"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Teknologia- ja ICT-oikeus sekä tietosuoja- ja dataoikeus"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Yhtiöoikeus, vero-oikeus ja työoikeus"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Kiinteistö- ja rakentamisoikeus sekä ympäristö- ja maankäyttöoikeus"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200460",
+     "org": "Pääkaupunkiseudun Kaupunkiliikenne Oy",
+     "published": "2026-12-10T05:05:06+02:00",
+     "reasons": [
+      "CPV 79100000",
+      "oikeudelli, sopimusoikeu, tietosuoja, tyooikeu"
+     ],
+     "title": "Oikeudelliset palvelut",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/40683/notice/200460/overview",
+     "value": 3020000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000"
+     ],
+     "currency": "EUR",
+     "deadline": "2033-01-14T23:59:00+02:00",
+     "desc": "Kyberturvan ja tietosuojan asiantuntijapalvelut 2027 (00864) DYNAAMISEN HANKINTAJÄRJESTELMÄN KOHDE\n\nTämän dynaamisen hankintajärjestelmän (DPS) kohteena ovat kyberturvallisuuteen, tietosuojaan ja tiedonhallintaan liittyvät asiantuntijapalvelut Hansel Oy:n asiakkaille. Asiantuntijapalvelujen lisäksi asiakkaat voivat hankkia rajoitetusti myös hankinnan kohteen mukaisten toimeksiantojen toteutuksessa hyödynnettäviä laitteita, valmisohjelmistoja ja/tai käyttöympäristöjä. DPS:n kohde on kuvattu tarkemmin osallistumispyynnössä ja sen liitteissä, erityisesti liitteessä \"Dynaamisen hankintajärjestelmän kohde\". \n\nDPS:n keston aikana kaikki kiinnostuneet ehdokkaat voivat tehdä siihen osallistumishakemuksen. \n\nDPS on voimassa hankintailmoituksessa ilmoitettuun päivään asti, ellei sitä keskeytetä tai muuteta DPS:n voimassaollessa. \n\nHansel Oy:n asiakkaat toteuttavat hankinnat DPS:ään hyväksyttyjen ehdokkaiden kesken DPS:n sisäisillä kilpailutuksilla, jotka voivat ajoittua DPS:n koko hankintavaiheen ajalle. DPS:n hankintavaihe alkaa perustamisvaiheen jälkeen 15.1.2027 ja päättyy DPS:n voimassaoloajan päättyessä. \n\nAsiakkaiden hankintasopimukset voivat olla voimassa enintään kuusi (6) vuotta.\n\n\nDYNAAMISEN HANKINTAJÄRJESTELMÄN LAAJUUS \n\nDynaamisen hankintajärjestelmän ennakoitu kokonaisarvo on enintään 150 000 000 euroa (ilman arvonlisäveroa).,",
+     "docs_url": "https://tarjouspalvelu.fi/hansel?id=639704&tpk=41587fdc-6ce2-4f6e-949e-0e7798ea84d2",
+     "dps": true,
+     "framework": false,
+     "id": 200534,
+     "key": "EF-200534",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000"
+       ],
+       "title": "Kyberturvan ja tietosuojan asiantuntijapalvelut 2027 (00864)"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200534",
+     "org": "Hansel Oy",
+     "published": "2026-12-10T06:05:04+02:00",
+     "reasons": [
+      "tietosuoja"
+     ],
+     "title": "Kyberturvan ja tietosuojan asiantuntijapalvelut 2027 (00864)",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41567/notice/200534/overview",
+     "value": 150000000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79100000",
+      "79410000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-02-01T09:00:00+02:00",
+     "desc": "Hankinnan kohteena ovat juridiset ja taloudelliset asiantuntijapalvelut.  Tämän sopimuksen perusteella hankintoja voivat tehdä Vantaan kaupungin kaikki toimialat sekä Vantaan tilapalvelut Vantti Oy, VTK Kiinteistöt Oy ja VAV-konserni. \n\nHankinta on jaettu kahdeksaan  (8) osa-alueeseen:\n\nJuridiset asiantuntijapalvelut\n\nOsa-alue 1: Yhtiö-oikeus: erityisesti Corporate Governance, yritysjärjestelyt, sopimusoikeus ja vero-oikeus sekä järjestelyjen verovaikutukset \n\nOsa-alue 2: Julkiset hankinnat, kilpailuoikeus, valtiontuet, hallinto-oikeus\n\nOsa-alue 3: Ympäristöoikeus, kiinteistöt: erityisesti kiinteistökehittäminen, rakentaminen ja vuokraustoiminta\n\nOsa-alue 4: Tietosuoja ja tekoäly\n\nOsa-alue 5: Palvelussuhteisiin liittyvä lainsäädäntö\n\nOsa-alue 6: Työvoimapalvelulainsäädäntö ja kotouttamiseen liittyvä lainsäädäntö \n\nJuridiset palvelut voivat sisältää, mutta eivät rajoitu seuraaviin: oikeudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset sekä koulutus. Juridiset palvelut eivät sisällä oikeudenkäyntejä.\n\nTaloudelliset asiantuntijapalvelut:\n\nOsa-alue 7: Yhtiöiden ja osakkeiden arvonmääritykset, Yhteisöjen toimintoihin ja toimintojen järjestämiseen liittyvät taloudelliset tarkastelut, taloudelliset neuvonannot ja selvitykset yritysjärjestelyissä, merkittävissä projekteissa ja muutostilanteissa, pääoma- ja rahoitusratkaisut sekä niiden uudelleenjärjestelyt, sisäisen  valvonnan ja riskienhallinnan asiantuntijapalvelut liittyen strategisiin, taloudellisiin, operatiivisiin sekä kyber- ja sääntelyriskeihin, muut taloudelliset selvitykset ja arvioinnit\n\nOsa-alue 8: Tuottavuus- /tuotantotapaselvitykset\n\nOsa-alueille valitaan enintään 6 toimittajaa., Osa-alue 1: Yhtiö-oikeus: erityisesti Corporate Governance, yritysjärjestelyt, sopimusoikeus ja vero-oikeus sekä järjestelyjen verovaikutukset Tämä osa-alue pitää sisällään seuraavat kokonaisuudet:\n\nYhtiöoikeus, Corporate Governance, Yritysjärjestelyt, Sopimusoikeus, Vero-oikeus sekä järjestelyjen verovaikutukset.\n\nJuridiset palvelut voivat sisältää, mutta eivät rajoitu seuraaviin: oikeudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset sekä koulutus. Juridiset palvelut eivät sisällä oikeudenkäyntejä., Osa-alue 2: Julkiset hankinnat, kilpailuoikeus, valtiontuet, hallinto-oikeus Tämä osa-alue pitää sisällään seuraavat kokonaisuudet: \n\nJulkiset hankinnat, kilpailuoikeus ja valtiontuet, hallinto-oikeus; mm. hallintolain, kuntalain, yhdenvertaisuuslain ja julkisuuslain tulkinnat.\n\nJuridiset palvelut voivat sisältää, mutta eivät rajoitu seuraaviin: oikeudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset sekä koulutus. Juridiset palvelut eivät sisällä oikeudenkäyntejä., Osa-alue 3: Ympäristöoikeus, kiinteistöt: erityisesti kiinteistökehittäminen, rakentaminen ja vuokraustoiminta Tämä osa-alue pitää sisällään seuraavat kokonaisuudet:\n\nYmpäristöoikeus, kiinteistöt, kiinteistökehittäminen, rakentaminen ja vuokraustoiminta.\n\nJuridiset palvelut voivat sisältää, mutta eivät rajoitu seuraaviin: oikeudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset sekä koulutus. Juridiset palvelut eivät sisällä oikeudenkäyntejä., Osa-alue 4: Tietosuoja ja tekoäly Tämä osa-alue pitää sisällään seuraavat kokonaisuudet:\n\nTietosuoja ja tekoäly.\n\nJuridiset palvelut voivat sisältää, mutta eivät rajoitu seuraaviin: oikeudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset sekä koulutus. Juridiset palvelut eivät sisällä oikeudenkäyntejä., Osa-alue 5: Palvelussuhteisiin liittyvä lainsäädäntö Tämä osa-alue pitää sisällään seuraavat kokonaisuudet:\n\nPalvelussuhdelainsäädäntö, Työterveys, työturvallisuus, yhteistoiminta ja neuvottelumenettelyt.\n\nJuridiset palvelut voivat sisältää, mutta eivät rajoitu seuraaviin: oikeudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset sekä koulutus. Juridiset palvelut eivät sisällä oikeudenkäyntejä., Osa-alue 6: Työvoimapalvelulainsäädäntö ja kotouttamiseen liittyvä lainsäädäntö Tämä osa-alue pitää sisällään seuraavat kokonaisuudet:\n\nTyövoimapalvelulainsäädäntö, työttömyysturvalainsäädäntö, kotoutumisen edistämisen lainsäädäntö sekä mainittuihin oikeudenaloihin liittyvä juridisten ohjeiden laatiminen.\n\nJuridiset palvelut voivat sisältää, mutta eivät rajoitu seuraaviin: oikeudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset sekä koulutus. Juridiset palvelut eivät sisällä oikeudenkäyntejä., Osa-alue 7: Taloudelliset asiantuntijapalvelut Tämä osa-alue pitää sisällään taloudelliset asiantuntijapalvelut,  joka pitää sisällään seuraavat kokonaisuudet:\n\n- Yhtiöiden ja osakkeiden arvonmääritykset\n- Yhteisöjen toimintoihin ja toimintojen järjestämiseen liittyvät taloudelliset tarkastelut\n- Taloudelliset neuvonannot ja selvitykset yritysjärjestelyissä (yritysosto, yritysmyynti, rahoitus, uudelleenjärjestelyt), merkittävissä projekteissa ja muutostilanteissa\n- Pääoma- ja rahoitusratkaisut sekä niiden uudelleenjärjestelyt\n- Sisäisen valvonnan ja riskienhallinnan asiantuntijapalvelut liittyen strategisiin, taloudellisiin, operatiivisiin sekä kyber- ja sääntelyriskeihin\n- Muut taloudelliset selvitykset ja arvioinnit\n\nTaloudelliset asiantuntijapalvelut voivat sisältää mutta eivät rajoitu seuraaviin: taloudelliset selvitykset, auditoinnit, neuvonannot, asiakirjojen laatimiset, erityiset sisäisen valvonnan tarkastukset, liikkeenjohdon konsultointi ja edellä mainittuihin liittyvä koulutus., Osa-alue 8: Tuottavuus- /tuotantotapaselvitykset Tähän osa-alueeseen kuuluu tuottavuustarkasteluja eri toimialojen toiminnasta, joissa mahdollista kehittämispotentiaalia on tunnistettu.   \n\nTuottavuusselvitykseen voi sisältyä seuraavia osioita: \n• Organisoitumisen, prosessien, digitalisaation (mm. tekoäly, automaatio) ja toimintamallien ja analysointi \n• Operatiivisen toiminnan arviointi (tuotanto, kustannukset, päälopputuotteiden määrät ja yksikkökustannukset) \n• Operatiivisen toiminnan, prosessien ja kustannusrakenteen yhdistäminen sekä tuottavuusajureiden kuvaaminen \n• Tuotantotapamahdollisuuksien arviointi Jos prosessissa eri toimijoita, toimijoiden roolien arviointi osana tuotantotapa-arviointia   \n• Haasteiden ja kehitysaihioiden tunnistaminen ja kirkastaminen   \n• Huomioitavia tekijöitä palvelutuotannon volyymi, lainsäädännön vaatimukset sekä kehittämismahdollisuudet ja edellytykset \n• Tuotanto- ja toimintatapojen ja tehokkuuden vertailu benchmark-toimijoihin   \n• Euromääräisen kehityspotentiaalin arviointi/verifiointi \n• Toimenpidesuunnitelma, jossa määritelty tavoitetila tuotantotavan osalta, aikataulutettu taloudelliset ja toiminnalliset tavoitteet operatiivisen tehokkuuden ja prosessien kehittämiseen sekä määritelty tavoitteille mittarit,",
+     "docs_url": "https://tarjouspalvelu.fi/vantaa?id=639330&tpk=cbeec292-05cb-4f44-8f44-58fc49913a44",
+     "dps": false,
+     "framework": true,
+     "id": 200808,
+     "key": "EF-200808",
+     "level": "vahva",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Osa-alue 1: Yhtiö-oikeus: erityisesti Corporate Governance, yritysjärjestelyt, sopimusoikeus ja vero-oikeus sekä järjestelyjen verovaikutukset"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Osa-alue 2: Julkiset hankinnat, kilpailuoikeus, valtiontuet, hallinto-oikeus"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Osa-alue 3: Ympäristöoikeus, kiinteistöt: erityisesti kiinteistökehittäminen, rakentaminen ja vuokraustoiminta"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Osa-alue 4: Tietosuoja ja tekoäly"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Osa-alue 5: Palvelussuhteisiin liittyvä lainsäädäntö"
+      },
+      {
+       "cpv": [
+        "79100000"
+       ],
+       "title": "Osa-alue 6: Työvoimapalvelulainsäädäntö ja kotouttamiseen liittyvä lainsäädäntö"
+      },
+      {
+       "cpv": [
+        "79100000",
+        "79410000"
+       ],
+       "title": "Osa-alue 7: Taloudelliset asiantuntijapalvelut"
+      },
+      {
+       "cpv": [
+        "79410000"
+       ],
+       "title": "Osa-alue 8: Tuottavuus- /tuotantotapaselvitykset"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200808",
+     "org": "Vantaan kaupunki",
+     "published": "2026-12-13T08:05:03+02:00",
+     "reasons": [
+      "CPV 79100000",
+      "juridi, sopimusoikeu, tietosuoja, kilpailuoikeu"
+     ],
+     "title": "Juridiset ja taloudelliset palvelut",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41731/notice/200808/overview",
+     "value": 900000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79413000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-01-12T12:00:00+02:00",
+     "desc": "Strategisen viestinnän ja näkyvyyden asiantuntijapalvelut / Paraisten kaupunki Hankinnan kohteena ovat strategisen viestinnän ja näkyvyystyön asiantuntijapalvelut Paraisten kaupungille. \n\nHankinnan tavoitteena on löytää kaupungille pitkäjänteinen yhteistyökumppani tukemaan kaupungin tunnettuuden, vetovoiman ja näkyvyyden kehittämistä. \n\nHankinnan tarkempi sisältö on kuvattu liitteessä 1 Palvelukuvaus.,",
+     "docs_url": "https://tarjouspalvelu.fi/pargas?id=641172&tpk=04439695-ac03-4b90-95a0-6b1435b488d4",
+     "dps": false,
+     "framework": false,
+     "id": 200407,
+     "key": "EF-200407",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79413000"
+       ],
+       "title": "Strategisen viestinnän ja näkyvyyden asiantuntijapalvelut / Paraisten kaupunki"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200407",
+     "org": "Pargas stad - Paraisten kaupunki",
+     "published": "2026-12-08T14:42:15+02:00",
+     "reasons": [
+      "asiantuntijapalvelu"
+     ],
+     "title": "Strategisen viestinnän ja näkyvyyden asiantuntijapalvelut / Paraisten kaupunki",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41496/notice/200407/overview",
+     "value": 200000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-05T12:00:00+02:00",
+     "desc": "Suun terveydenhuollon tiedonhallinnan asiantuntija- ja konsultointipalvelu HANKINNAN KOHDE\n\nHankinnan kohteena on suun terveydenhuollon tiedonhallinnan asiantuntija- ja konsultointipalvelu tarjouspyynnössä ja sen liitteissä määritellyn mukaisesti.\n\nHankinnan kohde on kuvattu tarkemmin tarjouspyynnössä ja sen liitteissä, erityisesti liitteessä 2 \"Palvelukuvaus\".\n\nSOPIMUSKAUSI\n\nTavoitteena on, että sopimus tulee voimaan 8.2.2027 alkaen ja päättyy 31.12.2028. \n\nSopimuskausi täydennetään lopulliseen hankintasopimukseen ennen allekirjoittamista. Sopimus tulee voimaan aikaisintaan, kun molemmat sopijapuolet ovat allekirjoittaneet sopimuksen ja kun sopimuksen allekirjoittamiselle ei ole hankintalaista johtuvia esteitä. Jos sopimuksen voimaantulo lykkääntyy, päivitetään sopimuskauden päivämääriä kuitenkin siten, että sopimuksen viimeinen mahdollinen päättymispäivä optiokaudet mukaan luettuna on 31.12.2030.\n\nHANKINNAN LAAJUUS\n\nHankinnan laajuus on kuvattu tarjouspyynnön liitteessä 2 \"Palvelukuvaus\". Arvioitu hankittava työmäärä on 200 henkilötyötuntia vuodessa. Arvioitu työmäärä ei sido hankintayksikköä sopimuskaudella.,",
+     "docs_url": "https://tarjouspalvelu.fi/thl?id=640552&tpk=bf959723-617c-44a5-8f39-0d56da033e47",
+     "dps": false,
+     "framework": false,
+     "id": 200584,
+     "key": "EF-200584",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000"
+       ],
+       "title": "Suun terveydenhuollon tiedonhallinnan asiantuntija- ja konsultointipalvelu"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200584",
+     "org": "Terveyden ja hyvinvoinnin laitos",
+     "published": "2026-12-10T09:46:32+02:00",
+     "reasons": [
+      "konsultoin"
+     ],
+     "title": "Suun terveydenhuollon tiedonhallinnan asiantuntija- ja konsultointipalvelu",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41596/notice/200584/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "80400000"
+     ],
+     "currency": "",
+     "deadline": "2028-12-31T12:00:00+02:00",
+     "desc": "Porin kaupunki vastuukuntana järjestää Satakunnan työllisyysalueen lakisääteiset työvoimapalvelut. Satakunnan työllisyysalueen muut kunnat ovat Harjavalta, Jämijärvi, Kankaanpää, Karvia, Kokemäki, Merikarvia, Nakkila, Pomarkku, Siikainen ja Ulvila. Osana  työvoimapalveluita Porin kaupunki/Satakunnan työllisyysalue tilaa lupakorttikoulutuksia työnhakija-asiakkaiden tarpeisiin. Koulutuksen kohderyhmää ovat henkilöt, joiden työllistymisen esteenä lupakorttikoulutuksen puuttuminen on.\n\nHankinnan kohteena on määriteltyjen lupakorttikoulutusten hankinta Satakunnan työllisyysalueen asiakkaille. Hankinta käsittää erikseen muodostettavien ryhmien koulutusten toteuttamisen sekä mahdollisten yksittäisten asiakkaiden koulutuspaikkojen hankinnan.\n\nKoulutuksia voidaan toteuttaa kunkin pätevyyskoulutuksen vaatimusten mukaisesti: \n - lähiopetuksena eri paikkakunnilla (Pori, Harjavalta, Kankaanpää, Jämijärvi, Karvia, Kokemäki, Merikarvia, Nakkila, Pomarkku, Siikainen ja Ulvila) ja/tai\n - etäkoulutuksena, verkko- tai hybridikoulutuksena\n\nHankinnan toteutustapa, -paikka sekä -ajankohta vaihtelee asiakastarpeiden sekä koulutettavan lupakortin vaatimusten perusteella.\n\nTilaaja pyytää palveluntuottajia hakeutumaan toimittajarekisteriin. Toimittajarekisterin perusteella tilaaja toteuttaa lupa- ja korttikoulutusten hankintoja asiakastarpeiden mukaisesti tämän osallistumispyynnön ehtojen mukaisesti.\n\nKOHDERYHMÄ\nEnsisijaisena kohderyhmänä ovat Satakunnan työllisyysalueen työnhakija-asiakkaat, joiden työllistymistä koulutuksen suorittaminen edistää. Työnhakija-asiakkaita ohjataan palveluun tarpeen mukaan.\n\nLupa- ja pätevyyskoulutusten ja testien/kokeiden tarkempia sisältöjä, tavoitteita sekä järjestämistä on kuvattu tarjouspyynnössä osa-alueittain eriteltynä.\n\nTämän toimittajarekisterin perusteella hankittavat lupa- ja korttikoulutukset ovat tilaajan työnhakija-asiakkaille hankittavaa työvoimakoulutusta työvoimapalveluiden järjestämisestä annetun lain (380/2023) mukaisesti. Mikäli koulutusten järjestämistä koskeva lainsäädäntö, viranomaisohjeistus tai tilaajan toimintamallit muuttuvat toimittajarekisterin voimassaoloaikana, koulutukset voidaan toteuttaa kulloinkin voimassa olevien vaatimusten mukaisesti.\n\nKOULUTUKSEN TOTEUTTAMINEN JA SISÄLTÖ\nLupakortti- ja pätevyyskoulutuksia voidaan hankkia ja tilata ryhmämuotoisina toteutuksina tai yksittäisinä koulutuspaikkoina asiakkaiden tarpeiden perusteella.\n\nLähitoteutuksia voidaan tilata toteutettavaksi koko Satakunnan työllisyysalueen alueelle. Lähitoteutuksena järjestettävä koulutus toteutetaan pääsääntöisesti palveluntuottajan järjestämissä toimitiloissa. Palveluntuottajan tulee tarjota koulutukseen soveltuvat ja turvalliset työtilat ja laitteet.\n\nKoulutustarve syntyy asiakastarpeiden perusteella. Tarve vaihtelee:\n- ajallisesti\n- maantieteellisesti\n- toteutustavan (lähi-/verkko-/hybridikoulutus) osalta\n- osallistujamäärän osalta\n- koulutuksen sisällöllisten vaatimusten osalta, sillä koulutustarve voi perustua myös esim. työnantajien asettamiin edellytyksiin työllistymisen kannalta\n\nRyhmämuotoisia koulutuksia voidaan hankkia ennakolta tietylle alueelle tai ajankohtaan, vaikka osallistujamäärä ei hankintahetkellä olisi vielä lopullisesti tiedossa. Koulutus kohdennetaan myöhemmin muodostuvan asiakasryhmän tarpeisiin.\n\nMUUT EHDOT\nKoulutuksen kesto määräytyy palveluntuottajan toteutustavan mukaisesti. Koulutuksen enimmäiskesto on yksi (1) päivä (8 tuntia). Työvoimaviranomainen ohjaa asiakkaat palveluihin.\n\nHankittava määrä toteutuu työvoimaviranomaisen asiakastarpeiden sekä vuosittaisten määrärahojen puitteissa. Hankinnan toteuttamisessa noudatetaan lakia työvoimapalveluiden järjestämisestä (380/2023) ja sen nojalla annettavia valtioneuvoston ohjeita ja asetuksia. Tilaaja varaa itselleen oikeuden olla hankkimatta tässä osallistumispyynnössä mainittua koulutusta. \n\nPalveluun hyväksyminen ei tuota palveluntuottajalle yksinoikeutta myydä palvelua tilaajalle eikä sisällä määräostovelvoitetta. Tilaaja on oikeutettu kilpailuttamaan palvelun uudelleen sopimusaikana., Työturvallisuuspätevyys KOULUTUKSEN SISÄLTÖ\nKoulutuksen tulee johtaa työturvallisuusosaamisen ja -pätevyyden hankkimiseen. Palveluntuottajan tulee järjestää koulutus siten, että osallistujalla on mahdollisuus suorittaa hyväksytysti Työturvallisuuskortti® tai muu vastaava työelämässä yleisesti hyväksytty työturvallisuuspätevyys.\n\nKoulutuksen tavoitteena on, että osallistuja:\n\n- tunnistaa työympäristöön liittyviä vaaroja ja kuormitustekijöitä\n- ymmärtää työnantajan ja työntekijän työturvallisuuteen liittyvät vastuut ja velvollisuudet\n- osaa ehkäistä tapaturmia ja vaaratilanteita\n- ymmärtää yhteisen työpaikan turvallisuuskäytännöt\n- osaa toimia turvallisesti erilaisissa työympäristöissä\n- osaa toimia onnettomuus-, läheltä piti- ja vaaratilanteissa.\n\nTyöturvallisuuspätevyyskoulutuksella tarkoitetaan Työturvallisuuskeskuksen (TTK) mallin mukaista koulutusta tai muuta sitä vastaavaa työturvallisuuskoulutusta, jonka hyväksytystä suorittamisesta myönnetään työelämässä yleisesti hyväksytty työturvallisuutta osoittava todistus tai pätevyys.\n\nPalvelun tavoitteena on, että asiakas saavuttaa työelämässä edellytetyn työturvallisuuspätevyyden. Pätevyyden suorittamiseen liittyvä koe tai testi sisältyy palveluun.\n\nKOULUTUKSEN TOTEUTTAMINEN\nTyöturvallisuuspätevyyteen johtavia koulutuksia voidaan hankkia ryhmämuotoisina toteutuksina tai yksittäisinä koulutuspaikkoina asiakkaiden yksilöllisten tarpeiden perusteella.\n\nKoulutuksia voidaan hankkia lähitoteutuksena, etätoteutuksena tai verkkokoulutuksena.\n\nPalveluntuottaja vastaa koulutuksen toteuttamisesta, koulutusmateriaalista, mahdollisesta pätevyyskokeesta sekä osallistujalle annettavista todistuksista ja pätevyyden rekisteröintiin liittyvistä toimenpiteistä., Tulityökorttikoulutus ja -koe KOULUTUKSEN SISÄLTÖ\nPalveluntuottajan tulee järjestää Suomen Pelastusalan Keskusjärjestön (SPEK) Tulityökortti®-järjestelmän mukainen koulutus.\n\nTulityökortti®-koulutuksella tarkoitetaan koulutusta, joka antaa osallistujalle valmiudet turvalliseen tulitöiden suorittamiseen sekä johtaa voimassa olevan Tulityökortti®-pätevyyden saamiseen.\nPalvelun tavoitteena on, että asiakas suorittaa hyväksytysti Tulityökortti®-kokeen ja saa voimassa olevan Tulityökortti®-pätevyyden.\n \nHankinnan tavoitteena on poistaa työnhakija-asiakkaiden työllistymisen esteitä sellaisissa työtehtävissä, joissa työnantajat edellyttävät voimassa olevaa Tulityökortti®-pätevyyttä.\n\nKOULUTUKSEN TOTEUTTAMINEN\nTulitöiden turvallisuuspätevyyskoulutuksia voidaan toteuttaa koulutusjärjestelmän vaatimusten mukaisesti. Koulutukseen tulee sisältyä kaikki pätevyyden saamiseksi edellytetyt teoria- ja käytännön osuudet sekä mahdollinen koe tai muu osaamisen osoittaminen.\n\nPalveluntuottajan tulee huolehtia siitä, että koulutuksen hyväksytystä suorittamisesta myönnetään pätevyystodistus tai muu vastaava osoitus suoritetusta pätevyydestä.\n\nKoulutusta voidaan hankkia ryhmämuotoisina toteutuksina tai yksittäisinä koulutuspaikkoina asiakkaiden yksilöllisten tarpeiden perusteella., Hygieniapassikoulutus ja -testi KOULUTUKSEN SISÄLTÖ\nPalveluntuottajan tulee järjestää koulutus, joka valmentaa osallistujan suorittamaan hyväksytysti hygieniapassitestin ja osoittamaan elintarvikelainsäädännön edellyttämän hygieniaosaamisen.\n\nHygieniaosaamiskoulutuksella tarkoitetaan koulutusta, joka valmentaa osallistujan suorittamaan hyväksytysti Ruokaviraston hyväksymän hygieniapassitestin.\n\nKoulutuksen tavoitteena on, että osallistuja:\n- tuntee elintarvikehygienian perusteet\n- ymmärtää elintarvikkeiden turvalliseen käsittelyyn liittyvät keskeiset vaatimukset\n- tunnistaa elintarvikkeisiin liittyvät terveysriskit ja niiden ehkäisemisen keinot\n- hallitsee henkilökohtaisen hygienian merkityksen elintarviketyössä\n- tuntee omavalvonnan ja puhtaanapidon perusteet\n\nPalvelun tavoitteena on, että asiakas suorittaa hyväksytysti hygieniapassitestin ja saa voimassa olevan hygieniapassin. Hygieniapassitesti sisältyy palveluun.\n\nHankinnan tavoitteena on poistaa työnhakija-asiakkaiden työllistymisen esteitä sellaisissa työtehtävissä, joissa työnantajat edellyttävät hygieniapassia.\n\nKoulutuksessa tulee noudattaa elintarvikehygieenistä osaamista koskevaa kulloinkin voimassa olevaa lainsäädäntöä ja viranomaismääräyksiä, mukaan lukien:\n- Euroopan parlamentin ja neuvoston asetus (EY) N:o 852/2004 elintarvikehygieniasta\n- Elintarvikelaki (297/2021)\n- Ruokaviraston voimassa oleva määräys hygieniaosaamisesta\n\nKoulutusta voidaan hankkia ryhmämuotoisina toteutuksina tai yksittäisinä koulutuspaikkoina asiakkaiden yksilöllisten tarpeiden perusteella., Anniskelupassikoulutus ja -koe KOULUTUKSEN SISÄLTÖ\nPalveluntuottajan tulee järjestää koulutus, joka valmentaa osallistujan suorittamaan hyväksytysti anniskelupassin osaamistestin ja osoittamaan alkoholilainsäädännön edellyttämän anniskeluosaamisen.\n\nAnniskelupassikoulutuksella tarkoitetaan koulutusta, joka valmentaa osallistujan suorittamaan hyväksytysti anniskelupassin osaamistestin.\n\nKoulutuksen tavoitteena on, että osallistuja:\n- tuntee alkoholijuomien anniskelua koskevan keskeisen lainsäädännön\n- ymmärtää anniskelupaikan henkilökunnan vastuut ja velvollisuudet\n- tuntee anniskelukieltoihin liittyvät säännökset\n- osaa valvoa anniskelua ja ylläpitää järjestystä anniskelupaikassa\n- tuntee anniskelualuetta ja anniskeluaikoja koskevat vaatimukset\n- osaa toimia vastuullisen anniskelun periaatteiden mukaisesti\n\nPalvelun tavoitteena on, että asiakas suorittaa hyväksytysti anniskelupassin osaamiskokeen ja saa anniskeluosaamisen osoittavan todistuksen (anniskelupassi)\n\nHankinnan tavoitteena on poistaa työnhakija-asiakkaiden työllistymisen esteitä sellaisissa työtehtävissä, joissa työnantajat edellyttävät anniskelupassia tai muuta alkoholilainsäädännön tuntemisen osoittavaa todistusta.\n\nKoulutuksessa tulee noudattaa anniskeluosaamista koskevaa kulloinkin voimassa olevaa lainsäädäntöä ja viranomaisohjeistusta, mukaan lukien:\n- Alkoholilaki (1102/2017)\n- Lupa- ja valvontaviraston (LVV) anniskelupassia koskevat ohjeet\n- Alkoholijuomien anniskelua koskevat voimassa olevat viranomaisohjeet\n\nKoulutusta voidaan hankkia ryhmämuotoisina toteutuksina tai yksittäisinä koulutuspaikkoina asiakkaiden yksilöllisten tarpeiden perusteella.,",
+     "docs_url": "https://tarjouspalvelu.fi/pori?id=615037&tpk=94f589f5-900c-43f2-ac38-351b8cb1161c",
+     "dps": true,
+     "framework": false,
+     "id": 200834,
+     "key": "EF-200834",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Työturvallisuuspätevyys"
+      },
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Tulityökorttikoulutus ja -koe"
+      },
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Hygieniapassikoulutus ja -testi"
+      },
+      {
+       "cpv": [
+        "80400000"
+       ],
+       "title": "Anniskelupassikoulutus ja -koe"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200834",
+     "org": "Porin kaupunki/Satakunnan työllisyysalue",
+     "published": "2026-12-11T16:08:30+02:00",
+     "reasons": [
+      "koulutus"
+     ],
+     "title": "Työllistymistä tukevien lupa- ja korttikoulutusten toimittajarekisteri 2027-2028",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41753/notice/200834/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73000000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-01-14T16:00:00+02:00",
+     "desc": "EU:n pakkausasetuksen jätteen synnyn ehkäisyä ja uudelleenkäytön edistämistä koskevien toimien täytäntöönpanoa tukevan selvityksen hankinta EU:n uusi pakkaus- ja pakkausjäteasetus (EU) 2025/40 (PPWR) tuli voimaan 12.2.2025 ja sitä on sovellettu 12.8.2026 lähtien. Pakkausasetus velvoittaa jäsenvaltioita vähentämään syntyvän pakkausjätteen määrää henkeä kohti 5 % vuoteen 2030, 10 % vuoteen 2035 ja 15 % vuoteen 2040 verrattuna vuoden 2018 tasoon. Lisäksi pakkausasetus asettaa sitovia uudelleenkäyttötavoitteita vuodelle 2030 kuljetus- ja ryhmäpakkauksille sekä juomapakkauksille. Asetus sisältää uudelleenkäyttöä koskevia velvoitteita myös noutoruoka- ja -juoma-alalle sekä tiettyjen kertakäyttöisten muovipakkausten kieltoja vuodesta 2030 alkaen.\n\nHankittavan selvityksen tarkoituksena on tuottaa ympäristöministeriölle tietopohja ja konkreettiset toimenpide-ehdotukset kansallisen pakkausjätteen synnyn ehkäisysuunnitelman laatimiseksi sekä pakkausasetuksen uudelleenkäyttövelvoitteiden kansalliseksi toimeenpanemiseksi, ottaen huomioon  kansallisesti sovellettavissa olevat joustot ja vapautukset.\n\nSelvitys toteutetaan yhtenä kokonaisuutena, joka jakautuu kahteen tiiviisti toisiinsa kytkeytyvään työpakettiin: 1) pakkausjätteen synnyn ehkäisyn suunnitelma ja 2) pakkausten uudelleenkäyttöä koskevien velvoitteiden toimeenpano.\n\nToimeksiannon lopputuloksena toimitetaan talouden toimijoiden päätöksentekoa ja toimia, säädösvalmistelua tai muita ohjauskeinoja sekä pakkausjätteen synnyn ehkäisysuunnitelman valmistelua tukeva loppuraportti.\n\nTyö käynnistyy helmikuussa 2027, ja sen tulee olla valmis viimeistään 15.12.2027.\n\nTarjousten vertailuperusteena on kokonaistaloudellinen edullisuus, joka muodostuu kokonaisuudessaan laadullisista kriteereistä. Hankinnalle on varattu yhteensä 100 000 euron (ALV 0 %) määräraha, jolla tulee kattaa kaikki hankintaan liittyvät työt sekä hankkeen väli- ja loppuraporttien laatiminen.\n\nHankintaa ei ole jaettu osiin, koska on tärkeää, että selvityksen kokonaiskuvan hallinta pysyy yhdellä taholla.\n\nHankinnan kohde on kuvattu tarkemmin tarjouspyynnön liitteessä 1 Hankinnan kohteen kuvaus.,",
+     "docs_url": "https://tarjouspalvelu.fi/ymparistoministerio?id=641482&tpk=991651f1-68c1-4673-98c2-3fca087226d1",
+     "dps": false,
+     "framework": false,
+     "id": 200894,
+     "key": "EF-200894",
+     "level": "tarkista",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "EU:n pakkausasetuksen jätteen synnyn ehkäisyä ja uudelleenkäytön edistämistä koskevien toimien täytäntöönpanoa tukevan selvityksen hankinta"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200894",
+     "org": "Ympäristöministeriö",
+     "published": "2026-12-14T11:14:24+02:00",
+     "reasons": [
+      "kuvauksessa: säädösvalmistelu"
+     ],
+     "title": "EU:n pakkausasetuksen jätteen synnyn ehkäisyä ja uudelleenkäytön edistämistä koskevien toimien täytäntöönpanoa tukevan selvityksen hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41789/notice/200894/overview",
+     "value": 100000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73000000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-11T12:00:00+02:00",
+     "desc": "Muistitietoarkiston haastattelupalvelujen hankinta Eduskunnan kanslia hakee tällä kilpailutuksella veteraanikansanedustajien haastattelujen tekoon yhteistyökumppania, jonka kanssa veteraanikansanedustajien haastatteluja voidaan tuottaa vuodesta 2027 alkaen.  \n\nTässä tarjouspyynnössä ja sen liitteissä on kuvattu näiden haastattelupalveluiden sisältö sekä hankinnan ehdot.\n\nHankinnan kuvaus; liite 2 Hankinnan kohteen kuvaus.,",
+     "docs_url": "https://tarjouspalvelu.fi/eduskunta?id=635747&tpk=16d2ed93-2837-4cff-b701-cf4083f25b8a",
+     "dps": false,
+     "framework": false,
+     "id": 200280,
+     "key": "EF-200280",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "Muistitietoarkiston haastattelupalvelujen hankinta"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200280",
+     "org": "Eduskunnan kanslia",
+     "published": "2026-12-08T06:05:06+02:00",
+     "reasons": [],
+     "title": "Muistitietoarkiston haastattelupalvelujen hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41423/notice/200280/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73111000"
+     ],
+     "currency": "",
+     "deadline": "2032-12-31T14:00:00+02:00",
+     "desc": "2027 / Dynamic Purchasing System for Sequencing Services for Human-Derived Biological Samples The contracting authority establishes a Dynamic Purchasing System for sequencing services for human-derived biological samples. All suppliers meeting the suitability requirements will be admitted to the system. Individual procurements will be conducted through mini-competitions within the DPS. The procedure is fully electronic.\n\nThis Dynamic Purchasing System covers sequencing and associated laboratory and bioinformatics services for human-derived biological samples. The DPS is platform-agnostic and includes services performed using commercially available sequencing, enrichment, and single-cell analysis technologies, such as but not limited to:\n\nSequencing modalities\nWhole Genome Sequencing (WGS), Whole Exome Sequencing (WES)\nTargeted DNA and RNA sequencing (custom and standardized panels)\nRNA-seq (bulk), single-cell and single-nucleus RNA-seq\nATAC-seq (bulk), single-cell and single-nucleus ATAC-seq\nChIP-seq and chromatin-state profiling\nHi-C and related genome conformation assays\n\nSequencing platforms (non-exhaustive, non-binding examples)\n-Short-read sequencing platforms, including optical- and chemistry-based systems\n-Long-read sequencing platforms, including single-molecule real-time and nanopore-based systems\n-Capillary electrophoresis Sanger sequencing systems (e.g., platforms commonly represented by ABI 3730/3500 series or equivalent)\n-Two-color and novel chemistry short-read platforms (e.g., platforms comparable to AVITI or equivalent)\n\nSingle-cell and enrichment systems (non-binding examples)\n-Microfluidics- and droplet-based single-cell workflows (e.g., platforms comparable to 10x Genomics Chromium or equivalent)\n-Hybrid capture and target enrichment kits/workflows (e.g., systems comparable to Twist Bioscience target capture or equivalent)\n\nThe DPS also covers:\n-Sample reception, QC, and nucleic acid preparation\n-Library preparation and enrichment\n-Sequencing execution\n-Primary, secondary, and optional tertiary bioinformatics analysis\n-Secure data delivery and optional data archiving\n\nAll platforms and workflows offered must be commercially validated, reproducible, and compliant with biosafety and data protection requirements for human-derived materials.\n\n\nDynamic Purchasing System (DPS) Operating Model\n\nA Dynamic Purchasing System (DPS) is an entirely electronic procurement framework used to purchase goods, services, or works that are commonly available on the market. Unlike a traditional framework agreement, the DPS remains open for new suppliers to join at any time during its validity, as long as they meet the selection criteria.\n\nHow the DPS Works:\n\n1. Establishment of the DPS\n\nThe contracting authority defines the procurement scope, requirements, and supplier qualification criteria. A contract notice is published, and the DPS is set up as an electronic system (e.g., in an e-procurement platform). No suppliers or prices are selected at this stage—only the system is created.\n\n2. Supplier Admission\n\nSuppliers can apply to join the DPS at any point while the system is active. They submit evidence that they meet the predefined eligibility and capability requirements. Once verified, they are admitted to the DPS supplier pool.\n\n3. Call-Off (Mini-Competition) Procedure\n\nWhen a specific need arises, the contracting authority: Defines the requirements for that individual procurement and Invites suppliers under the DPS to submit bids. A competitive bidding process follows, typically with simplified tender documentation. Minimum tendering period is 10 days in DPS and the exact object of the procurement is a case by case decision.\n\n4. Evaluation and Contract Award\n\nBids are evaluated based on the award criteria defined for that specific call-off. A contract is then awarded to the supplier offering the best value according to the evaluation.\n\nEvaluation criteria generally include (but not limited to):\n-Price range 20–80%\n-Quality / protocols / turnaround time range 20–80%\n\n5. System Remains Open\n\nNew suppliers may continue joining the DPS throughout its duration. Requirements and call-offs may be repeated as needed. There is no limit on the number of suppliers admitted.,",
+     "docs_url": "https://tarjouspalvelu.fi/helsinginyliopisto?id=640740&tpk=7bc15697-3172-4656-a5fb-9314dc2c708b",
+     "dps": true,
+     "framework": false,
+     "id": 200393,
+     "key": "EF-200393",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73111000"
+       ],
+       "title": "2027 / Dynamic Purchasing System for Sequencing Services for Human-Derived Biological Samples"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200393",
+     "org": "Helsingin yliopisto",
+     "published": "2026-12-09T06:05:01+02:00",
+     "reasons": [],
+     "title": "2027 / Dynamic Purchasing System for Sequencing Services for Human-Derived Biological Samples",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41493/notice/200393/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73111000"
+     ],
+     "currency": "EUR",
+     "deadline": "2027-01-08T12:00:00+02:00",
+     "desc": "Biomarkers from plasma High-throughput profiling of biomarkers in human plasma/serum, for research use, as technically described in the Appendix 1. The offered service may also involve a more comprehensive panel that contains all analytes listed in the Appendix 1 and fulfills the technical requirements. \n\nTenderer(s) are requested to submit a quotation for 500-1000 samples, together with firm prices for up to 2000, up to 3000, and up to 5000 samples as optional items. All quoted prices shall be binding on the tenderer for three years from the date of the contract. University of Helsinki reserves all rights at its sole discretion, to decide the final order size, to place additional orders at the quoted prices within the validity period, and to retender. \n\nPrice quotes are requested as per unit (sample), including all costs and covering all required analytes. The estimated cost for the analysis of 500-1000 samples shall not exceed the maximum amount of 250 EURO per analyzed sample (including all costs and excluding VAT).\n\nThe duration of the contract is three (3) years from the date of the contract. The intended commencement is Q1 2027.\n\nShipping of samples:\nPlasma (25-200uL) samples in cryo-tubes will be delivered in dry ice. Samples are coded with a study-specific tube ID and a sample datasheet will be delivered electronically. In addition, the data will include a sample ID, position in cryo-boxes, and volume. The samples may be delivered in multiple batches.\n\nDelivery of results:\nResults should include at minimum the following information: \n(1) Extensive annotation of all analytes in the assay (e.g. name, UniProt ID,  target antigens)\n(2) Raw data prior to any QC or normalization\n(3) Normalized/QCed data with a clear description on how the data was processed and annotated. In addition, a release report with quality control (QC) procedures made to the data together with any relevant metadata required for interpretation or for archival purposes should be released together with the data. \n(4) The supplier has to offer a reliable and secure cloud-based solution for the delivery of the results to FIMM. The delivery term is DAP (Delivered At Place).\n(5) Bridging data, when multiple batches involved\n(6) The results and sample information should be stored until the end of the contract by the supplier. All samples and data provided by the Customer to the Supplier, as well as all data generated during the provision of the service must be returned or permanently destroyed upon completion of the service, as instructed by the Customer.,",
+     "docs_url": "https://tarjouspalvelu.fi/helsinginyliopisto?id=640350&tpk=a3b5af8b-645d-4c16-9e46-3bbed7bc412e",
+     "dps": false,
+     "framework": false,
+     "id": 200544,
+     "key": "EF-200544",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73111000"
+       ],
+       "title": "Biomarkers from plasma"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200544",
+     "org": "University of Helsinki / INAR",
+     "published": "2026-12-10T06:05:05+02:00",
+     "reasons": [],
+     "title": "Biomarkers from plasma",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41574/notice/200544/overview",
+     "value": 250000.0
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-18T12:00:00+02:00",
+     "desc": "Talous- ja palkkahallinnon palvelut Nokian Vuokrakodit Oy:lle ja Nokian Jäähalli Oy:lle Hankinnan kohteena on Nokian Vuokrakodit Oy:n ja Nokian Jäähalli Oy:n (jäljempänä \"Tilaajat\") talous- ja palkkahallinnon palvelut (jäljempänä \"Palvelu\").\n\nTarjoajan tulee tarjota Palvelu molemmille Tilaajille. Molemmille Tilaajille luodaan oma järjestelmäympäristö. Molemmat Tilaajat tekevät omat sopimukset. Järjestelmän käyttöönottoprojekti voi kuitenkin olla osin yhteinen.\n\nTilaajilla on kilpailutushetkellä käytössä Netvisorin Professional sekä lisäpalveluina palkanlaskenta, työajankirjaus sekä sähköinen allekirjoitus. Palvelu täytyy tuottaa samalla järjestelmällä. Kts. hankinnan kohteen tarkempi kuvaus ja Palvelun vähimmäisvaatimukset tarjouspyynnön liitteiltä 2 ja 3.\n\nPalveluiden käyttöönotto tapahtuu siten, että uuden Palvelun tulee olla Tilaajien käytössä kokonaisuudessaan 1.9.2027 alkaen. Käyttöönottoprojektien on suunniteltu alkavan keväällä 2027, mutta ajankohta tarkentuu tarjoajan antaman aikataulun perusteella. Jotta talous- ja palkkahallinnon palveluihin ei tulisi katkoksia, sopimus voidaan siirtymäjärjestelyjen vuoksi allekirjoittaa heti hankintapäätöksen saatua lainvoiman.\n\nVarsinainen sopimuskausi on 24 kuukautta, jonka jälkeen optiona on, että sopimus voidaan muuttaa toistaiseksi voimassa olevaksi sopimukseksi. Päätös option käytöstä on tilaajakohtainen. Kilpailutuksen perusteella valitaan yksi (1) Toimittaja, joka tuottaa Palvelun molemmille Tilaajille.,",
+     "docs_url": "https://tarjouspalvelu.fi/kuha?id=640866&tpk=982eb237-5b1c-4e8f-9a33-57c19ed9bcc9",
+     "dps": false,
+     "framework": false,
+     "id": 200818,
+     "key": "EF-200818",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000"
+       ],
+       "title": "Talous- ja palkkahallinnon palvelut Nokian Vuokrakodit Oy:lle ja Nokian Jäähalli Oy:lle"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200818",
+     "org": "Kuntien Hankintapalvelut KuHa Oy",
+     "published": "2026-12-11T15:17:08+02:00",
+     "reasons": [],
+     "title": "Talous- ja palkkahallinnon palvelut Nokian Vuokrakodit Oy:lle ja Nokian Jäähalli Oy:lle",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41740/notice/200818/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "73000000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-19T16:00:00+02:00",
+     "desc": "Lupa- ja valvontavirasto pyytää tarjoustanne pintavesien (järvet ja Itämeren rannikko) tilan seurantaohjelman mukaisten kasviplanktonnäytteiden taksonomisesta määrityksestä. Tehtävä on kuvattu tarkemmin tarjouspyynnön liitteenä olevassa sopimusluonnoksessa sekä linkitetyissä menetelmäohjeissa, joita työssä tulee noudattaa. \n\nMääritettävien näytteiden kokonaislukumäärät ovat: \n- vuoden 2026 näytteet (toteutunut näytemäärä): järvet 580, rannikko 202\n- vuoden 2027 (sopimuksen optiovuosi; arvio näytemäärästä: järvet 593, rannikko 208\n \nTyö on jaettu osa-alueisin (osiin), jotka ilmenevät tarjouspyynnön seuraavissa kohdissa. Osa-aluejaottelu perustuu näytteenoton ns. hankinta-alueisiin (HA), jotka ovat käytössä vielä vuoden 2027 näytteenotossa. Näytteenotosta vastaavat Lupa- ja valvontaviraston sopimuskumppanit, jotka toimittavat näytteet valituille määritystyön palveluntarjoajille. Hankinta-alueiden kartta on esitetty liitteessä 1.\n\nVuosi 2027: Optiovuosi lunastetaan sopimusluonnoksessa kuvatulla tavalla., HA1 järvinäytteet Järvinäytteet hankinta-alueella 1 (näytteenottolaitos Eurofins Environment Testing Finland Oy).\n \n- Vuoden 2026 näytteitä 183 kpl\n- Vuoden 2027 (optiovuosi, arvio näytemäärästä) näytteitä 174 kpl, HA2+HA4 järvinäytteet Järvinäytteet hankinta-alueilla 2 ja 4 (näytteenottolaitos Eurofins Environment Testing Finland Oy).\n \n- Vuoden 2026 näytteitä 153 kpl\n- Vuoden 2027 (optiovuosi, arvio näytemäärästä) näytteitä 156 kpl, HA3+HA5 järvinäytteet Järvinäytteet hankinta-alueilla 3 ja 5 (näytteenottolaitos KVVY Tutkimus Oy).\n \n- Vuoden 2026 näytteitä 130 kpl\n- Vuoden 2027 (optiovuosi, arvio näytemäärästä) näytteitä 139 kpl, HA6+HA7 järvinäytteet Järvinäytteet hankinta-alueilla 6 ja 7 (näytteenottolaitos Eurofins Ahma Oy). \n\n- Vuoden 2026 näytteitä 114 kpl\n- Vuoden 2027 (optiovuosi, arvio näytemäärästä) näytteitä 124 kpl, HA2+HA4 rannikkonäytteet Rannikkonäytteet hankinta-alueilla 2 ja 4 (näytteenottolaitoksena Eurofins Environment Testing Finland Oy). \n\n- Vuoden 2026 näytteitä 123 kpl\n- Vuoden 2027 (optiovuosi, arvio näytemäärästä) näytteitä 124 kpl, HA5+HA6+HA7 rannikkonäytteet Rannikkonäytteet hankinta-alueilla 5, 6 ja 7 (KVVY Tutkimus Oy ja Eurofins Ahma Oy). \n\n- Vuoden 2026 näytteitä 79 kpl\n- Vuoden 2027 (optiovuosi, arvio näytemäärästä) näytteitä 84 kpl,",
+     "docs_url": "https://tarjouspalvelu.fi/luva?id=640982&tpk=0cc705de-0f2f-430a-a537-91652e598d4c",
+     "dps": false,
+     "framework": false,
+     "id": 200838,
+     "key": "EF-200838",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "HA1 järvinäytteet"
+      },
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "HA2+HA4 järvinäytteet"
+      },
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "HA3+HA5 järvinäytteet"
+      },
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "HA6+HA7 järvinäytteet"
+      },
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "HA2+HA4 rannikkonäytteet"
+      },
+      {
+       "cpv": [
+        "73000000"
+       ],
+       "title": "HA5+HA6+HA7 rannikkonäytteet"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200838",
+     "org": "Lupa- ja valvontavirasto",
+     "published": "2026-12-13T16:05:04+02:00",
+     "reasons": [],
+     "title": "Kasviplanktonnäytteiden taksonominen määritys vuosien 2026 ja 2027 seurantanäytteistä",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41756/notice/200838/overview",
+     "value": null
+    }
+   ],
+   "start": "2026-12-08T00:00:00+02:00"
   }
  },
  "seen": {
@@ -5515,6 +6067,19 @@
   "EF-200150": "2026-12-01",
   "EF-200183": "2026-12-01",
   "EF-200221": "2026-12-01",
+  "EF-200280": "2026-12-08",
+  "EF-200291": "2026-12-08",
+  "EF-200393": "2026-12-08",
+  "EF-200407": "2026-12-08",
+  "EF-200460": "2026-12-08",
+  "EF-200534": "2026-12-08",
+  "EF-200544": "2026-12-08",
+  "EF-200584": "2026-12-08",
+  "EF-200808": "2026-12-08",
+  "EF-200818": "2026-12-08",
+  "EF-200834": "2026-12-08",
+  "EF-200838": "2026-12-08",
+  "EF-200894": "2026-12-08",
   "EF-57633": "2026-09-22",
   "EF-57770": "2026-09-22",
   "EF-57779": "2026-09-22",
@@ -5645,5 +6210,5 @@
   "EF-63798": "2026-12-01",
   "EF-63837": "2026-12-01"
  },
- "watermark": "2026-12-07T18:00:09+02:00"
+ "watermark": "2026-12-14T11:48:33+02:00"
 }
