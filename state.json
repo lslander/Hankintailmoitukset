@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-14T11:48:33+02:00",
+ "last_run": "2026-12-14T23:25:17+02:00",
  "periods": {
   "2026-09-22": {
    "end": "2026-09-28T23:59:59+03:00",
@@ -6050,6 +6050,72 @@
      "title": "Kasviplanktonnäytteiden taksonominen määritys vuosien 2026 ja 2027 seurantanäytteistä",
      "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41756/notice/200838/overview",
      "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79000000",
+      "79411100"
+     ],
+     "currency": "",
+     "deadline": "2027-01-15T12:00:00+02:00",
+     "desc": "Market Entry and Trade Promotion Services for Finnish and Estonian SMEs in Ukraine FINNISH:\n\nHankinnan kohteena ovat konsulttipalvelut, joilla tuetaan suomalaisia ja virolaisia pk-yrityksiä Ukrainan markkinoille pääsyssä. Palveluihin kuuluvat muun muassa markkina-analyysit, potentiaalisten asiakkaiden ja liikekumppaneiden tunnistaminen ja kontaktointi, yritysten välinen verkostoituminen ja kumppanien yhteen saattaminen (B2B-matchmaking), yritysdelegaatioihin liittyvät palvelut (Ukrainassa) sekä muut vastaavat palvelut, kuten tarkemmin kuvataan liitteessä 1 (Hankinnan kuvaus).\n\nHankinnan tarkempi kuvaus esitetään sopimuksessa (Liite 3 Puitesopimus luonnos) ja tarjouspyynnön liitteellä 1 (Hankinnan kohteen kuvaus).\n\nSOPIMUSKAUSI\nSopimuskauden suunniteltu alkamispäivä on arviolta tammikuussa 2027. Sopimuskausi päättyy 30.4.2029.\n\nHANKINNAN ARVIOITU KOKONAISARVO\nHankinnan arvioitu kokonaisarvo on 210 000 euroa (alv 0 %).\n\nPALVELUNTUOTTAJAN VALINTA\nValitaan kuusi (6) tarjoajaa, joiden tarjoukset tarjoavat parhaan hinta-laatusuhteen.\n\nENGLISH:\n\nThe procurement concerns consultancy services aimed at supporting Finnish and Estonian SMEs in entering the Ukrainian market. The services including for example market analyses; identification and contacting of potential customers and business partners; business networking and bringing companies and partners together (B2B matchmaking); services related to business delegations in Ukraine; and other similar services, as described in more detail in Annex 1 (Description of the Procurement).\n\nThe procurement is further described in the Contract (Appendix 3, Framework Agreement Draft) and in Appendix 1 to the Request for Tender (Procurement Description).\n\nCONTRACT PERIOD\nThe planned start date of the contract period is approximately January 2027. The contract period ends on 30.4.2029\n\n\nESTIMATED TOTAL VALUE OF THE PROCUREMENT\nThe estimated total value of the procurement is 210 000 EUR (VAT 0%).\n\nSUPPLIER SELECTION\nThe six (6) tenderers offering the best price-quality ratio shall be selected.,",
+     "docs_url": "https://tarjouspalvelu.fi/businessfinland?id=635918&tpk=009f9f51-bb7c-463c-9ce3-2393d1bce1d0",
+     "dps": false,
+     "framework": true,
+     "id": 200919,
+     "key": "EF-200919",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79000000",
+        "79411100"
+       ],
+       "title": "Market Entry and Trade Promotion Services for Finnish and Estonian SMEs in Ukraine"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200919",
+     "org": "Business Finland Oy",
+     "published": "2026-12-14T13:01:39+02:00",
+     "reasons": [],
+     "title": "Market Entry and Trade Promotion Services for Finnish and Estonian SMEs in Ukraine",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41806/notice/200919/overview",
+     "value": null
+    },
+    {
+     "corrigendum": false,
+     "cpv": [
+      "79400000"
+     ],
+     "currency": "",
+     "deadline": "2027-01-13T12:00:00+02:00",
+     "desc": "Short-Term Expert(s) for Digital Public Services in Uzbekistan This procurement concerns the engagement of one or two experts to support the Digital Government Projects Management Center under the Ministry of Digital Technologies of Uzbekistan in developing human-centric, integrated and proactive digital public services. The assignment combines diagnostic and design work, technical advisory support, capacity building and stakeholder cooperation. Its overall objective is to help the Center move from fragmented online service delivery towards life-event-based services. These services are to be supported by trustworthy digital identification, an accessible open data ecosystem and reliable interagency data exchange.\n\nThe assignment will be implemented primarily on-site in Tashkent, with a maximum duration of 130 person-days, of which up to 30% may be delivered remotely. The assignment is expected to commence between mid-February and the end of March 2027. The assignment may be delivered by a single expert or by two complementary experts and may additionally include limited organisational backstopping from the experts' home organisation. This provides flexibility for Finnish organisations to combine expertise where needed.\n\nHAUS Finnish Institute of Public Management Ltd implements this procurement under the Finnish Digital and Green Transition (FDGT) project. Through FDGT, HAUS mobilises Finnish expertise to support the digital development of public institutions in Africa, Asia and Latin America through targeted expert secondments. Finnish experts may represent public-sector organisations, private-sector entities, individual entrepreneurs, SMEs, larger firms or civil society organisations.\n\nUzbekistan is in an active phase of digital transformation and aims to enter the top 30 of the UN E-Government Development Index by 2030. More than 875 public services are already available online through the my.gov.uz portal. However, many are still delivered in a fragmented manner, and the Online Services Index remains the main factor holding back the country's overall ranking. The systems for digital identification and electronic authorizations, open data and interagency data exchange also need further development.\n\nThe expert(s) will review the current state of my.gov.uz and its mobile application and develop a practical methodology for life-event-based service design. They will apply the methodology to two to three priority service groups and prepare an action plan for improving the Online Services Index. In addition, the assignment includes proposals for improving digital identification and electronic authorizations, drawing on Suomi.fi e-Authorizations. It also includes recommendations for developing the open data ecosystem and interagency data exchange, together with two rounds of training for the Center's staff.\n\nThe secondment provides Finnish organisations with an opportunity to gain practical experience, establish local networks and explore cooperation opportunities within Uzbekistan's digital government ecosystem. The expert(s) will work with the Center as an established public-sector host, while the contract is concluded with HAUS. The main assignment-related costs, including expert remuneration, travel, accommodation and daily allowances, are covered under the agreed contractual arrangements.\n\nHAUS handles the contracts and payments for the assignment. The Center will act as the host organisation and principal counterpart. It will provide access to relevant information, systems and partner agencies, coordinate stakeholder engagement and support the validation of the assignment's outputs.\n\nA more detailed description of the procurement is available in Annex 1 (ToR), which can be accessed by signing in to Tarjouspalvelu.,",
+     "docs_url": "https://tarjouspalvelu.fi/hausoy?id=641533&tpk=3a21ab8f-5cf7-4de5-95bd-879ba00b21de",
+     "dps": false,
+     "framework": false,
+     "id": 200971,
+     "key": "EF-200971",
+     "level": "heikko",
+     "lot_only": false,
+     "lots": [
+      {
+       "cpv": [
+        "79400000"
+       ],
+       "title": "Short-Term Expert(s) for Digital Public Services in Uzbekistan"
+      }
+     ],
+     "main_type": "ContractNotices",
+     "number": "2026-200971",
+     "org": "HAUS kehittämiskeskus Oy",
+     "published": "2026-12-14T16:36:16+02:00",
+     "reasons": [],
+     "title": "Short-Term Expert(s) for Digital Public Services in Uzbekistan",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/41833/notice/200971/overview",
+     "value": null
     }
    ],
    "start": "2026-12-08T00:00:00+02:00"
@@ -6080,6 +6146,8 @@
   "EF-200834": "2026-12-08",
   "EF-200838": "2026-12-08",
   "EF-200894": "2026-12-08",
+  "EF-200919": "2026-12-08",
+  "EF-200971": "2026-12-08",
   "EF-57633": "2026-09-22",
   "EF-57770": "2026-09-22",
   "EF-57779": "2026-09-22",
@@ -6210,5 +6278,5 @@
   "EF-63798": "2026-12-01",
   "EF-63837": "2026-12-01"
  },
- "watermark": "2026-12-14T11:48:33+02:00"
+ "watermark": "2026-12-14T23:25:17+02:00"
 }
